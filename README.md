@@ -1,7 +1,7 @@
 # INSSC_conference: conference paper package
 
 **Paper:** *Versatility of Mathematical Graph Theory in Social Science, Management and Engineering: When Does a Central Element Become a Critical One?*
-**Authors:** Pratik Pokhrel (corresponding author, pratik.083bel026@acem.edu.np), Shanker Dhakal, Binayak Ojha, Bipun Man Pati, all at ACEM, Kathmandu.
+**Authors:** Pratik Pokhrel, Shanker Dhakal, Binayak Ojha, Bipun Man Pati, all at ACEM, Kathmandu.
 **Package date:** 27 November 2026.
 
 ## Folders
