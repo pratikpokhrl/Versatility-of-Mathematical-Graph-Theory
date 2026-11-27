@@ -1,0 +1,325 @@
+% Conference version v3 (2026-11-27): voice and reasoning revision of v2. v1: conference_v1_backup.tex; v2: conference_v2.tex.
+% Compile: pdflatex conference_v3 && bibtex conference_v3 && pdflatex conference_v3 && pdflatex conference_v3
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[left=1.8cm,right=1.8cm,top=1.6cm,bottom=1.6cm]{geometry}
+\usepackage[english]{babel}
+\usepackage[font=small,labelfont=bf,skip=4pt]{caption}
+\usepackage{enumitem}\setlist{itemsep=1pt,topsep=2pt}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,array}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds,calc,decorations.pathreplacing}
+\usepackage{placeins}
+\usepackage{multicol}
+\input{figures/source/colors.tex}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage[numbers,square,sort&compress]{natbib}
+\setlength{\bibsep}{0pt plus 0.5pt}\renewcommand{\bibfont}{\footnotesize}
+\usepackage[colorlinks=true,linkcolor=navy,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{doi}
+\makeatletter\g@addto@macro\UrlBreaks{\do\a\do\b\do\c\do\d\do\e\do\f\do\g\do\h\do\i\do\j\do\k\do\l\do\m\do\n\do\o\do\p\do\q\do\r\do\s\do\t\do\u\do\v\do\w\do\x\do\y\do\z\do\0\do\1\do\2\do\3\do\4\do\5\do\6\do\7\do\8\do\9}\makeatother
+\usepackage[nameinlink,capitalise]{cleveref}
+\newcommand{\status}[1]{{\normalfont\textbf{#1}}}
+\makeatletter\newcommand{\inputtable}[1]{\@@input #1 }\makeatother
+\input{results/numbers.tex}
+\input{results/numbers_ministries.tex}
+\input{results/numbers_ews.tex}
+\newcommand{\pdffig}[2][\linewidth]{\includegraphics[width=#1]{figures/pdf/#2.pdf}}
+\newcommand{\tikzfig}[2][\linewidth]{\resizebox{#1}{!}{\input{figures/source/#2.tex}}}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}\setlength{\intextsep}{10pt plus 2pt minus 2pt}\setlength{\floatsep}{17pt plus 3pt minus 2pt}
+\renewcommand{\topfraction}{0.9}\renewcommand{\bottomfraction}{0.8}\renewcommand{\textfraction}{0.07}\renewcommand{\floatpagefraction}{0.85}
+\setcounter{topnumber}{3}\setcounter{bottomnumber}{2}\setcounter{totalnumber}{5}
+
+\title{\vspace{-1.6cm}\textbf{Versatility of Mathematical Graph Theory in Social Science, Management and Engineering: When Does a Central Element Become a Critical One?}}
+\author{Pratik Pokhrel$^{1}$, Shanker Dhakal$^{2,*}$, Binayak Ojha$^{3}$ and Bipun Man Pati$^{4}$\\[3pt]
+\small $^{1}$Department of Electrical Engineering, Advanced College of Engineering and Management (ACEM),\\ \small Tribhuvan University, Kathmandu, Nepal\\
+\small $^{2}$Center for Academia-Industry Linkages and International Collaboration, ACEM, Kathmandu, Nepal\\
+\small $^{3}$Department of Electronics and Computer Engineering, ACEM, Kathmandu, Nepal\\
+\small $^{4}$AI Research Center, ACEM, Kathmandu, Nepal\\
+\small Emails: \href{mailto:pratik.083bel026@acem.edu.np}{\texttt{pratik.083bel026@acem.edu.np}}, \href{mailto:shanker.dhakal@acem.edu.np}{\texttt{shanker.dhakal@acem.edu.np}}$^{*}$,\\ \small \href{mailto:binayak.ojha@acem.edu.np}{\texttt{binayak.ojha@acem.edu.np}}, \href{mailto:bemaanpati@gmail.com}{\texttt{bemaanpati@gmail.com}}\quad($^{*}$corresponding author)}
+\date{}
+
+\raggedbottom
+\begin{document}
+\maketitle
+\vspace{-2.5em}
+\begin{abstract}
+\noindent Centrality scores are widely used to decide which person, organisation, facility or device matters most in a network, yet the highest-ranked element is not always the one whose loss or action changes the outcome. This paper asks, across social science, management and engineering, \emph{when does a central element in a network actually become a critical one?} Separating structural importance $f(v)$ from operational outcome $g(v)$, we propose a four-part check: (A) does the measure assume the process that actually runs on the network, (B) does the network stay unchanged while it runs, (C) are failures independent of the process, and (D) does $f$ rank the elements as $g$ does? We apply it to four cases. In Zachary's karate club (real data), centrality predicts how far a simulated message spreads from one member (Spearman $\rho$ up to \rhoSingleEig), but two central members of the same group reach fewer people than the two leaders of different groups. In Nepal's 2026 ministry restructuring (public records), in-degree identifies the merged ministries, while the Prime Minister's Office gained importance through the functions it received. In \ensN{} synthetic supply networks, betweenness is only moderately related to the delivery lost when a facility is removed (median $\rho=\ensRhoMed$) and picks the most critical facility in only \ensTopSame\% of networks. In simulations of a flood early-warning network for the Melamchi valley, centrality-based placement reaches an expected coverage of \ewsRiverBtw--\ewsLamRuleBk, against \ewsAwareMin--\ewsAwareMax{} for designs that account for failures, because the flood destroys devices while the warning travels. Centrality describes position; criticality depends on the process, its timing and its failures.
+
+\smallskip\noindent\textbf{Keywords:} graph theory; centrality; criticality; social and institutional networks; supply networks; flood early warning
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+A sociologist studying friendships, a manager planning shipments and an engineer designing a warning system can all describe their problem as a graph: a set of nodes joined by links. They can also compute the same numbers on it, such as degree or betweenness centrality \citep{wasserman1994,newman2010}. The mathematics is the same in every field. What a number \emph{means} is not, because it depends on what moves through the network. \citet{borgatti2005} showed that betweenness, which counts shortest paths, describes a parcel sent along the shortest route well but describes gossip, which spreads along many routes at once, poorly.
+
+This matters because centrality is often used to decide where to act: whom to inform first, which supplier to protect, where to place a sensor. We separate two ideas that are often treated as one. A \emph{central} element holds a prominent position in the network. A \emph{critical} element is one whose loss or action changes the outcome we care about, such as how many people hear a message, how many goods are delivered or how many villages are warned in time.
+
+\paragraph{Related work and what is missing.} The tools themselves are shared widely \citep{borgatti2009}; the difficulty lies in interpretation. In social network analysis, \citet{borgatti2006} showed that centrality measures differ in the kind of paths they count, and work on spreading found that the best-connected people are often not the best spreaders \citep{kitsak2010,lu2016} or the best targets for an intervention \citep{valente2012}; \citet{bringmann2019} reached a similar conclusion for psychological networks. These studies stay within one field and one kind of process. Supply-chain research uses centrality to describe a firm's position and exposure \citep{kim2011}, but reviews of actual disruptions point mainly to inventories, contracts and backup suppliers \citep{katsaliaki2021,ivanov2020}, which a network diagram does not show. In infrastructure the evidence is sharper: \citet{hines2010} found that topological vulnerability rankings of power grids, of the kind produced by removal experiments \citep{albert2004}, can disagree with models of physical power flow, and \citet{meng2018} found a weaker link between topology and resilience in water networks than often assumed. Finally, temporal-network research shows that a path in a fixed diagram may not be usable once the timing of contacts matters \citep{kempe2002,holme2015}. Each strand identifies one reason why a central element may not be critical, and robustness and resilience surveys catalogue many measures \citep{freitas2022,hosseini2016}, but none offers a single, testable account that brings these reasons together across fields. That is what this paper attempts.
+
+\paragraph{Research questions and contribution.} \textbf{RQ1:} under what conditions does a structural measure point to the operationally critical elements, and how can these conditions be checked before the measure is used? \textbf{RQ2:} in cases from social science, management and engineering, where do central and critical elements coincide, and where do they not? Our contribution is a four-part check (\cref{sec:check}), stated with explicit notation, and its application to four cases. The cases were chosen so that each involves a different process (spreading of information, transfer of government functions, capacity-limited flow and a timed relay of messages) and so that together they cover different kinds of evidence:
+\begin{itemize}[leftmargin=1.5em,itemsep=0pt,topsep=2pt]
+\item \status{Real data}: calculations on a published dataset;
+\item \status{Documented}: public records and news reports;
+\item \status{Hypothetical}: constructed or synthetic networks;
+\item \status{Simulated}: model results, not field observations.
+\end{itemize}
+\Cref{sec:social,sec:ministry,sec:supply,sec:ews} present the cases, \cref{sec:discussion} compares them, and \cref{sec:limitations,sec:conclusion} give the limitations and conclusions.
+
+\section{Centrality measures and the four-part check}\label{sec:check}
+\subsection{Networks and notation}
+A network is a graph $G=(V,E)$ with $n=|V|$ nodes and $m=|E|$ links. Its adjacency matrix $A$ has $A_{uv}=1$ if $u$ and $v$ are linked and $0$ otherwise; in a directed graph a link $u\to v$ can be used only in that direction. The degree $k_v=\sum_u A_{uv}$ is the number of links of $v$, and $D=\operatorname{diag}(k_1,\dots,k_n)$ collects the degrees. The distance $d(u,v)$ is the number of links on a shortest path from $u$ to $v$. \Cref{tab:graphs} lists the graph used in each case.
+
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Graphs used in the four cases. $f$: structural measure tested; $g$: operational outcome.}
+\label{tab:graphs}
+\begin{tabularx}{\linewidth}{@{}l r r l L L@{}}
+\toprule
+\textbf{Case} & $n$ & $m$ & \textbf{Type} & \textbf{$f(v)$} & \textbf{$g(v)$}\\
+\midrule
+Karate club & 34 & 78 & undirected, unweighted & degree, closeness, betweenness, eigenvector, PageRank & people reached by a simulated message\\
+Ministries & 42 & 27 & directed, unweighted & in-degree & function received; whether a merger lasted\\
+Supply example & 15 & 18 & directed, capacitated & betweenness & relative loss of delivery $\Delta_v$\\
+Supply ensemble & 15 & 22 & directed, capacitated & betweenness & relative loss of delivery $\Delta_v$\\
+Warning network & \multicolumn{2}{c}{per design} & undirected, timed failures & betweenness, closeness, degree, $a(G)$ & expected coverage\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Centrality measures}
+Each centrality measure $f:V\to\mathbb{R}$ gives every node a score. We test the measures that are most often used in the three fields, rather than newer variants, because the question is whether the familiar tools can be trusted. We use the definitions and normalisations of NetworkX \citep{hagberg2008}:
+\begin{align}
+C_D(v) &= \frac{k_v}{n-1}, &
+C_C(v) &= \frac{n-1}{\sum_{u\ne v} d(u,v)}, &
+C_B(v) &= c\sum_{s\ne v\ne t}\frac{\sigma_{st}(v)}{\sigma_{st}}. \label{eq:cent}
+\end{align}
+Degree centrality $C_D$ is the share of other nodes a node touches directly. Closeness $C_C$ is the inverse of the average distance to all others, so a node that reaches everyone quickly scores high. In betweenness $C_B$, $\sigma_{st}$ is the number of shortest paths from $s$ to $t$ and $\sigma_{st}(v)$ the number of those that pass through $v$; the factor $c=2/[(n-1)(n-2)]$ for undirected and $c=1/[(n-1)(n-2)]$ for directed graphs scales the score to $[0,1]$. We compute it with Brandes' algorithm \citep{brandes2001}.
+
+Eigenvector centrality gives a node a high score when its neighbours have high scores:
+\begin{equation}\label{eq:eig}
+\lambda_1 x_v=\sum_u A_{uv}x_u, \qquad \textstyle\sum_v x_v^2=1,
+\end{equation}
+where $\lambda_1$ is the largest eigenvalue of $A$ and $x$ its eigenvector with non-negative entries \citep{bonacich1987}. PageRank is a variant for directed or uneven networks: with damping $\alpha=0.85$, $\mathrm{PR}(v)=(1-\alpha)/n+\alpha\sum_{u\to v}\mathrm{PR}(u)/k^{\mathrm{out}}_u$. On Krackhardt's ten-person ``kite'' network the four measures name four different ``most important'' people \citep{krackhardt1990}.
+
+\subsection{Whole-network measures}
+Two spectral measures describe the whole network. The graph Laplacian is $L=D-A$. Its eigenvalues satisfy $0=\lambda_1\le\lambda_2\le\dots\le\lambda_n$, and the second-smallest,
+\begin{equation}\label{eq:a}
+a(G)=\lambda_2(L),
+\end{equation}
+is the \emph{algebraic connectivity} \citep{fiedler1973}. It is zero exactly when the graph is disconnected, and larger values mean the network is harder to cut into two parts. It is a property of the whole graph: it does not say which node is critical. The \emph{Kirchhoff index} treats every link as a 1\,$\Omega$ resistor and adds the effective resistance $R_{ij}$ between every pair of nodes; for a connected graph
+\begin{equation}\label{eq:kf}
+\mathrm{Kf}(G)=\sum_{i<j}R_{ij}=n\sum_{i=2}^{n}\frac{1}{\lambda_i}.
+\end{equation}
+A small value means that nodes are joined by many short, parallel routes \citep{kleinrandic1993,gutmanmohar1996}.
+
+\subsection{Operational outcomes and the four-part check}
+Let $f(v)$ be the structural importance a measure assigns to element $v$, and $g(v)$ the operational outcome linked to $v$, for example the people reached when $v$ starts a message or the delivery lost when $v$ fails. Let $P$ be the process that runs on the network (spreading, flow or message relay), $G(t)$ the network at time $t$ during the process, and $F$ the failure process, which decides which elements stop working and when. When $g$ is a loss of performance $Q$, we use the relative loss
+\begin{equation}\label{eq:loss}
+\Delta_v=\frac{Q(G)-Q(G-v)}{Q(G)},\qquad Q(G)>0,
+\end{equation}
+where $G-v$ is the network without $v$. $\Delta_v=0$ means the loss of $v$ does not matter and $\Delta_v=1$ means it stops all service. The ratio is undefined if $Q(G)=0$; this never occurs in our cases (\cref{sec:supply}).
+
+The measure $f$ can be trusted to find the critical elements only if four conditions hold (\cref{tab:check}). Checks A--C can be answered before any calculation. Check A follows Borgatti's analysis of centrality and flow; checks B and C extend it to networks that change or fail while $P$ runs. Check D needs data or a model of $g$.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Four-part check for using a structural measure $f$ to find the elements that are critical for an outcome $g$ (\status{proposed}).}
+\label{tab:check}
+\begin{tabularx}{\linewidth}{P{2.7cm} L L}
+\toprule
+\textbf{Check} & \textbf{Question} & \textbf{What to do if it fails}\\
+\midrule
+A. Process & Does the process assumed by $f$ (transfer along shortest paths, spreading along many routes, flow limited by capacity) match $P$? & use a measure matched to $P$\\
+B. Time & Is $G(t)=G$ for the whole time $P$ runs? & use time-respecting paths; static measures overstate performance\\
+C. Failure & Is $F$ independent of $P$ and are failures independent of each other? & model correlated or process-caused failures explicitly\\
+D. Outcome validity & Does $f$ rank the elements in the same order as $g$? & use $g$ directly, or report $f$ with its agreement with $g$\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Measuring agreement (check D).} We report three things, because they can disagree: \textbf{(i)} \emph{ranking agreement}, Spearman's rank correlation $\rho$ between $f$ and $g$ \citep{spearman1904}, with tied values given their average rank as in SciPy ($\rho=1$ means identical rankings); \textbf{(ii)} \emph{top agreement}, whether the element ranked first by $f$ is also first by $g$; and \textbf{(iii)} \emph{performance}, the outcome achieved by the element or set that $f$ selects, compared with the best. A high $\rho$ does not guarantee \textbf{(ii)} or (iii), since it weights all positions equally, and many ties make it less informative.
+
+\paragraph{Time-respecting paths.} Check B is the least familiar of the four. \Cref{fig:temporal} shows a network with no single point of failure on paper that still fails to deliver a message in time, because a node stops working before the message passes through it or the message arrives after its deadline. A route that respects these times is a \emph{time-respecting path}. Static measures ignore timing and cannot detect this.
+
+\begin{figure}[!htbp]
+\centering
+\tikzfig[0.8\linewidth]{static_vs_temporal}
+\caption{Static connectivity versus reaching the target in time (\status{illustrative}). (a) Two sources reach the target through a relay, so neither source is a single point of failure. (b) The same network over time: source $s_1$ fails before it finishes its work, so its route never starts. A message from $s_2$ arrives before the deadline; the same route started three minutes later ($s_2'$) is still connected but arrives too late.}
+\label{fig:temporal}
+\end{figure}
+
+\paragraph{Twelve common measures.} \Cref{tab:matrix} applies checks A--C to twelve common measures and measure families. It is the authors' assessment rather than a result; only the measures tested in the four cases have direct evidence behind them. Measures tied to a particular process, such as betweenness, are the least reliable outside their original setting, while maximum flow and minimum cut remain reliable wherever the real process is a divisible flow limited by capacity.
+
+\begin{table}[!htbp]
+\centering\scriptsize
+\caption{Key assumption of common measures and when they mislead (\status{proposed}).}
+\label{tab:matrix}
+\begin{tabularx}{\linewidth}{P{2.4cm} L L P{1.75cm}}
+\toprule
+\textbf{Measure} & \textbf{Key assumption} & \textbf{Misleading when} & \textbf{Needs time / failure extension}\\
+\midrule
+Degree & direct contact matters & reach depends on paths or capacity & rarely\\
+Betweenness & flow follows shortest paths; intermediaries control it & flow is capacity-limited or spreads along many routes & yes\\
+Closeness & efficient transfer along shortest paths & network changes or is disconnected & yes\\
+Eigenvector, PageRank & influence spreads along many routes at once & a single message must arrive by a deadline & yes\\
+Shortest path & one item, additive cost or delay & links vanish during transit & yes (time-respecting)\\
+Density, clustering & ties are comparable & ties differ in strength or kind & rarely\\
+Algebraic connectivity & whole-network cohesion; weakest cut & the objective is coverage, service or timely delivery & yes\\
+Kirchhoff index & sum of pairwise effective resistances; many short parallel routes & a single route or single message matters & yes\\
+Minimum spanning tree & cost alone matters & any single failure matters & failure\\
+Minimum cut / max flow & divisible, capacity-limited flow & a single message or social tie & failure\\
+Efficiency & parallel transfer along shortest paths & capacities or deadlines matter & yes\\
+Dominating set, set cover & a site serves its neighbourhood & ``serving'' needs timing and connectivity & yes\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Social science: Zachary's karate club}\label{sec:social}
+\paragraph{Background (\status{real data}).} In the early 1970s the anthropologist Wayne Zachary recorded the friendships among the \karN{} members of a university karate club ($m=\karM$ ties) \citep{zachary1977}. A dispute between the instructor and the club president later split the club into two groups, each gathered around one of them. We use it because the real outcome is known and the network is small enough to simulate every member and candidate pair many times; it is also a standard test case \citep{girvan2002}.
+
+\paragraph{Communities and leaders.} The Louvain community-detection method \citep{blondel2008} finds \karNcomm{} closely knit groups (\cref{fig:karate}a). The signs of the entries of the eigenvector belonging to $\lambda_2$ (the Fiedler vector) split the members into two sides and place all but \karFiedlerMis{} on the side they later joined. The two leaders, members 0 and 33, have the highest degree, betweenness and eigenvector centrality.
+
+\paragraph{Spreading model.} The independent cascade model \citep{kempe2003} was chosen because it is the standard model for word-of-mouth spreading and has one parameter. The starters are informed at step 0; each newly informed person has one chance to tell each uninformed friend and succeeds with probability $p=0.1$; the process stops when no one new is informed. We use a low $p$ on purpose: with $p=1$ every starter informs the whole club, so position would not matter. The outcome $g$ is the number of informed members, averaged over repeated runs with a fixed random seed.
+
+\paragraph{One starter versus a pair.} The two questions sound similar but are not. With one starter, only that person's position matters. With two, what matters is how many \emph{different} people they reach together, so two well-connected friends who know the same people add little to each other. For a single starter, centrality works well: over all 34 members, the rank correlation between eigenvector centrality and the number reached is \rhoSingleEig, and every measure tested reaches at least \rhoSingleBtw{} (\cref{fig:outcome}). For a pair, the top-two rule of degree, eigenvector centrality and betweenness all select the two leaders, and so does a greedy search that adds the best starter one at a time. This pair reaches \spreadDeg{} members on average (standard error 0.04; \cref{fig:karate}b, where the betweenness bar shows \spreadBtw{} only because the same pair was simulated in a different order). The two members with the highest closeness, 0 and 2, reach only \spreadClo, because both belong to the same group and many of their friends are shared. Random pairs reach \spreadRand. Centrality therefore ranks individuals well (checks A and D hold) but says nothing about overlap, which is what decides the best combination; the work on influential spreaders cited in \cref{sec:intro} made a similar observation for large networks. These are simulations of position, not observations of influence \citep{shalizi2011}.
+
+\begin{figure}[!htbp]
+\centering
+\pdffig[0.68\linewidth]{social_karate}
+\caption{(a) Zachary's karate club: colour shows Louvain communities, size shows betweenness and shape shows the group each member joined after the split. (b) Average number of members informed when a message starts from the top two members by each rule (independent cascade, $p=0.1$, 5,000 runs; bars show 95\% intervals). Degree, eigenvector, betweenness and greedy select the same pair (0 and 33); their small differences are simulation noise. \status{Real data}.}
+\label{fig:karate}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\pdffig[0.62\linewidth]{social_outcome_validity}
+\caption{Does centrality predict spread from one starter? (a) Eigenvector centrality of each member against the average number of people reached when that member starts alone (2,000 runs per member). (b) Spearman correlation between each measure and single-starter reach (check D). \status{Real data}.}
+\label{fig:outcome}
+\end{figure}
+
+\section{Institutional case: restructuring Nepal's ministries}\label{sec:ministry}
+\paragraph{Background (\status{documented}).} On 13 May 2026 the Cabinet of Nepal approved new allocation-of-business rules that reduced the number of federal ministries to \minAfter{} \citep{kpost2026cut}. Some ministries were merged and some were divided. The intelligence department and the information-technology functions of the former communications ministry were placed under the Office of the Prime Minister and Council of Ministers (PMO) \citep{kpost2026pmo}; a later amendment formalised the PMO's responsibility for information technology and digital governance \citep{kpost2026it}. We chose it because it is a recent, well-reported reorganisation and tests whether the framework extends beyond physical networks. Reports give 21 or 22 ministries before the change; we use the 22-unit list that matches the reported mergers.
+
+\paragraph{Building the network.} Public organisations that share tasks can be studied as networks \citep{provan2008}. Each node is a ministry or a transferred department, either before or after May 2026, and a directed link runs from a former unit to the ministry that took over its functions (\cref{fig:ministries}). We drew a link as \emph{documented} when a news report or ministry page states the transfer, and as \emph{inferred} when it rests only on the new ministry's name containing the old portfolio (for example, ``Education and Sports'' receiving sports from the former Youth and Sports ministry). Of the \minEdges{} links, 20 are documented and \minInferred{} inferred; the inferred ones are dashed, and each is marked in the data file. A ministry that continues unchanged keeps one link to itself. The in-degree of a new ministry counts the former units it brings together. \minHubs{} of the \minAfter{} new ministries have in-degree two or more (\cref{tab:ministries}); together they account for 16 links, and the other 11 ministries one link each. The count for the PMO (3) includes its own continuation, so it gains two units. \minSplit{} former ministries were divided between two successors.
+
+\paragraph{Structural versus functional importance.} In-degree measures how many policy areas are now coordinated inside one ministry. It does not measure power or influence. The merged ministries become structurally central. The PMO gains only two units, but these are intelligence and information technology, services on which much of government depends. Its importance comes from \emph{function}, which in-degree does not capture (check A).
+
+\paragraph{The 2018 restructuring.} The 2026 changes are too recent to judge, so we looked at Nepal's 2018 restructuring, whose outcomes are known. A combined labour, employment, women and children ministry was created in early 2018 \citep{republica2018restructure} and, according to secondary sources, separated again in March 2018 \citep{wiki_labour}. The combined agriculture, land-management and cooperatives ministry was split in two by a cabinet decision reported in late July 2018 \citep{republica2018split}. The merger of the energy and irrigation ministries, in contrast, has lasted to the present \citep{wiki_energy}. Network structure shows which ministries become hubs, but in these cases the political process decided whether a merger lasted. With three events, this is an illustration, not a statistical test.
+
+\begin{figure}[!htbp]
+\centering
+\pdffig[0.7\linewidth]{ministry_restructuring}
+\caption{Nepal's May 2026 restructuring as a directed network (\status{documented}). Left: the 22 former ministries and two transferred departments; right: the \minAfter{} ministries after the change, with their in-degree in brackets. Solid lines: links stated in the sources; dashed lines: links inferred from ministry names. Orange: ministries combining two or more units; red: departments moved to the PMO.}
+\label{fig:ministries}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering\small
+\caption{New ministries with in-degree two or more (\status{documented}, partly inferred). ``Units'' is the in-degree; the PMO's count includes its own continuation.}
+\label{tab:ministries}
+\begin{tabularx}{\linewidth}{P{4.6cm} c L}
+\toprule
+\textbf{Ministry after May 2026} & \textbf{Units} & \textbf{Former units}\\
+\midrule
+\inputtable{tables/tab_ministries.tex}
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Management case: supply networks}\label{sec:supply}
+\paragraph{Set-up (\status{hypothetical}).} A constructed network lets us know every capacity and compute each failure's effect exactly, which real supply data rarely allow. \Cref{fig:supply}a shows a constructed network of five suppliers, three plants, three distribution centres and four markets, with 18 directed shipping lanes. Each lane has a weekly capacity, and the four markets need \supDemand{} units per week. To compute the delivery $Q(G)$, a virtual source feeds every supplier without limit (so supplier output is never the constraint) and every market feeds a virtual sink with a capacity equal to its demand; $Q(G)$ is then the maximum flow from source to sink.
+
+\paragraph{Bottleneck.} The maximum flow is \supFlow{} units per week, so 15 units of demand (6.7\%) cannot be met. The max-flow min-cut theorem \citep{fordfulkerson1956} states that the maximum flow equals the smallest total capacity of links whose removal separates source from sink. Here that minimum cut is the lanes D1--M1, D2--M3 and P3--D3 together with the full demand of market M2 (\cref{fig:supply}a): widening these lanes, not adding suppliers, would raise deliveries.
+
+\paragraph{Removing facilities one at a time.} We removed each facility in turn, recomputed the maximum flow and obtained $\Delta_v$ from \cref{eq:loss}. Recomputing the flow assumes that shipments are rerouted perfectly after a loss, so $\Delta_v$ is the smallest possible damage; real rerouting would be slower and costlier. Losing distribution centre \supTopLoss{} cuts delivery most ($\Delta=\supLossTop$). Betweenness, computed on the directed network without the virtual nodes, ranks plant \supTopBtw{} first, whose loss gives $\Delta=\supLossP$ (\cref{fig:supply}b). So the rankings agree reasonably well ($\rho=\rhoSupplyExample$) and the betweenness choice achieves 94\% of the largest possible loss, but the top element differs. Betweenness counts shortest routes; delivery depends on capacity and on whether alternative routes exist (check A fails).
+
+\paragraph{Synthetic ensemble.} One constructed example could be unusual, so we repeated the test on \ensN{} random networks with the same four tiers (5, 3, 3 and 4 nodes). Every node links to two randomly chosen nodes in the next tier, so each facility has an alternative route, and a node left without an incoming link receives one; this gives 22 lanes. Capacities are random integers from 20 to 70 and market demands from 40 to 70, so that no single lane dominates and total demand is of the same order as capacity. The random seed is fixed (2026). Every network contains all 15 facilities and delivers a positive flow (the smallest is 121 units), so $\Delta_v$ is always defined. The median $\rho$ between betweenness and $\Delta_v$ is \ensRhoMed{} (\cref{fig:ensemble}), and the most central facility is also the most critical in only \ensTopSame\% of networks. Suppliers and markets lie on no path between other facilities, so their betweenness is always zero and 9 of the 15 nodes in each network share the same rank; using only plants and distribution centres, which avoids these ties, the median $\rho$ is \ensRhoMid. Betweenness is a quick first screen for important facilities, but finding the critical one needs a flow calculation.
+
+\begin{figure}[!htbp]
+\centering
+\pdffig[0.7\linewidth]{supply_network}
+\caption{(a) Hypothetical supply network; arrow width shows capacity and red dashed arrows show the minimum cut (the fourth part of the cut is market M2's demand). (b) Relative loss of delivery $\Delta_v$ when each node is removed, compared with betweenness scaled to a maximum of 1, for the eight nodes with the largest loss. \status{Hypothetical}.}
+\label{fig:supply}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\pdffig[0.46\linewidth]{supply_ensemble}
+\caption{Spearman correlation between betweenness and the relative loss of delivery $\Delta_v$, across \ensN{} random four-tier supply networks (\status{hypothetical}, synthetic; dashed line: median).}
+\label{fig:ensemble}
+\end{figure}
+
+\section{Engineering case: a flood early-warning network}\label{sec:ews}
+\paragraph{Background.} On 15 June 2021 a debris flood struck the Melamchi valley in central Nepal. The river gauge at Nakote recorded the rise in water level and was then destroyed \citep{adhikari2023}. We include this case because here the hazard the network must report can also destroy it. Only those two facts are observed. Everything else in this section is \status{simulated}: a small set of results from a separate study by the first author on warning-network design for this valley, redrawn; that study's model, optimisation and validation are not repeated here. Such devices stand inside the hazard zone they watch \citep{sattele2015}, and a warning helps only if it arrives in time \citep{basher2006}.
+
+\paragraph{How a warning travels.} A sensor on the riverbank or in the channel detects the rising water and confirms the reading. Radio relays pass the message to a gateway, and the gateway issues the warning to the villages downstream. A village is \emph{covered} in a simulated flood if the warning reaches it at least 15 minutes before the water does; this margin is the time people are assumed to need to move to safety. Together with 2 minutes to confirm a reading, 5 to process it and 5 to disseminate it, the chain needs about 27 minutes of fixed time, so a sensor is useful only if it detects the flood well upstream and survives long enough to report. Coverage is the population-weighted share of village--flood pairs covered across 13 design floods. A design is a set of sensors and relays bought within a cost budget of 8 relative units (channel sensor 1.0, bank sensor 1.6, relay 2.0, plus 1.0 for sites more than 3 km from a road), always together with two fixed gateways.
+
+\paragraph{Failures and timing.} Three things can stop a warning. A device can be destroyed by the flood before it passes the message on, even though it still appears in the network diagram (\cref{fig:temporal}b; checks B and C). Position matters here in a physical sense: bank-mounted sensors were destroyed before they could confirm a detection in \ewsBankLost\% of cases, sensors in the channel in \ewsChanLost\%. A radio link can fail. A device can also fail at random; the study assumes failure probabilities of 0.1 for each sensor, relay and gateway and link success probabilities from a radio link budget. Coverage averaged over these random failures is the \emph{expected coverage}. A component is a \emph{single point of failure} (a temporal cut) if it lies on every warning path that reaches at least one village in time; its loss alone reduces coverage to zero.
+
+\paragraph{Comparing placement rules.} \textbf{(i)} Centrality-based placement works poorly (\cref{fig:ews}). Placing sensors where river betweenness is highest gives an expected coverage of \ewsRiverBtw; choosing relays by radio closeness or degree gives \ewsCloseness; maximising algebraic connectivity gives \ewsLamRule, or \ewsLamRuleBk{} with bank sensors only. Evenly spaced bank sensors give \ewsUniform. Designs optimised for coverage with failures taken into account reach \ewsAwareMin--\ewsAwareMax. \textbf{(ii)} The design optimised for coverage when nothing fails covers \ewsBlindNom{} of the population, but only \ewsBlindExp{} once failures are included: every warning passes through one relay, which is therefore a single point of failure. Timing can create such a point even when the network diagram shows two independent routes: among the \ewsPairs{} two-sensor designs (with one fixed relay) that have two node-disjoint radio routes from the sensors to the gateways, \ewsTcut{} still have one. \textbf{(iii)} Algebraic connectivity cannot rank the designs (\cref{fig:lambda}). On 60 further simulated floods that were not used to choose the designs, two with the same $a(G)=\ewsLamEq$ reach \ewsLamEqLow{} and \ewsLamEqHigh{}; the design with the largest $a(G)$ ranks only third (\ewsLamOneCov); and the designs that have a single point of failure all have disconnected radio graphs ($a(G)=0$), yet their coverage ranges from \ewsBlindLo{} to \ewsBlindHi. Check D fails here because checks B and C fail.
+
+\paragraph{Scope of the simulated evidence.} The hydraulic model was compared with the 2021 observations and found plausible, but it was not calibrated; the failure probabilities are assumed; and coverage is an average over simulated floods, not a probability that a real person is warned. The results compare design rules within one model; they are not field validation.
+
+\begin{figure}[!htbp]
+\centering
+\pdffig[0.66\linewidth]{ews_rules}
+\caption{Coverage of nine designs at a cost budget of 8 units, Melamchi valley, 13 simulated design floods: without failures (open circles) and with random device and link failures (filled circles, values shown). Orange: centrality-based rules; grey: uniform spacing; red: coverage-only optimum; teal: failure-aware optima. \status{Simulated}; results of the first author's separate study, redrawn.}
+\label{fig:ews}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\pdffig[0.46\linewidth]{ews_lambda2}
+\caption{Algebraic connectivity $a(G)=\lambda_2(L)$ of each design's radio graph against its expected coverage on 60 additional simulated floods. Squares: designs with a single point of failure ($a(G)=0$ because their radio graphs are disconnected); circles: failure-aware designs. \status{Simulated}; results of the first author's separate study, redrawn.}
+\label{fig:lambda}
+\end{figure}
+
+\section{Cross-case discussion}\label{sec:discussion}
+\Cref{tab:synthesis} places the cases side by side. Read together, they suggest that centrality and criticality come apart for three distinct reasons, and that the reason matters more than the field. The first is \emph{combination}: in the karate club, centrality ranks single starters well, but the best pair is not simply the two highest-ranked people, because their reach overlaps. The second is \emph{missing attributes}: in-degree does not see what a ministry does, and betweenness does not see link capacity, so both fail check A even though the network does not change. The third is \emph{timing and process-caused failure}: in the warning network, the flood removes devices while the message is on its way, so a static measure describes a network that no longer exists when it matters (checks B and C).
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Central versus critical in the four cases.}
+\label{tab:synthesis}
+\begin{tabularx}{\linewidth}{P{2.4cm} P{2.6cm} L P{1.7cm}}
+\toprule
+\textbf{Case (evidence)} & \textbf{Central according to} & \textbf{Critical for the outcome} & \textbf{Check failed}\\
+\midrule
+Karate club (real) & degree, eigenvector & single starter: the same members ($\rho=\rhoSingleEig$); pairs: the two leaders of different groups & A (pairs only)\\
+Ministries (documented) & in-degree & function (PMO); whether a merger lasted depended on politics & A\\
+Supply (synthetic) & betweenness & facility with the largest $\Delta_v$; median $\rho=\ensRhoMed$, top agreement \ensTopSame\% & A\\
+Warning (simulated) & betweenness, closeness, $a(G)$ & component on every timely warning path; coverage \ewsRiverBtw--\ewsLamRuleBk{} vs \ewsAwareMin--\ewsAwareMax & B, C\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The cases also differ in how well they can be tested. In the karate club and the supply networks the outcome could be computed exactly, so check D gives a number. In the warning network it depends on a model with assumed inputs, so check D is only as good as that model. For the ministries the outcome is a political decision, and check D cannot be computed at all; there the framework can only say which kind of importance degree captures and which it misses. This is the main limit of the approach. Checks A--C can warn that a measure is likely to mislead, but they cannot show that it is right; only a comparison with the outcome can do that. The findings are consistent with the earlier warnings about centrality and about structural measures in infrastructure reviewed in \cref{sec:intro}, and extend them to government institutions and to networks damaged by the hazard they monitor. In practice, centrality shows where to look first; the candidates should then be tested with a spreading model, a flow calculation or a time-aware simulation.
+
+\section{Limitations}\label{sec:limitations}
+The karate results rest on one small network and one spreading probability; the ministry network on news and encyclopaedia sources, with 7 of 27 links inferred and three historical comparisons; the supply results on constructed networks with many tied ranks; and the warning results on simulations of one valley with assumed failure rates and an uncalibrated hydraulic model. Checks A--C and \cref{tab:matrix} are qualitative judgements.
+
+\section{Conclusion}\label{sec:conclusion}
+A central element becomes critical only when the process that matters runs through its position (check A), the network is still in place at the time it matters (B), and the element still works (C); only a comparison with the outcome itself (D) confirms it. In the four cases the checks identified where centrality was likely to mislead, and where the outcome could be computed, the comparison confirmed it. A graph measure can be carried between disciplines only when its assumptions are stated and it is tested against the outcome that matters.
+
+\paragraph{Data and code availability.}
+Karate-club data are distributed with NetworkX; the ministry data with sources and all analysis and figure code are available from the corresponding author on request.
+
+\paragraph{Use of AI tools.}
+An AI assistant (Claude, Anthropic) helped write and debug the analysis and plotting code, check the references against Crossref, and edit the language of the manuscript. The authors designed the study, selected the cases, interpreted the results, and checked all code outputs, numbers and references, and take full responsibility for the content.
+
+\paragraph{Conflict of interest.}
+The authors declare no competing interests.
+
+\FloatBarrier % keep every figure and table ahead of the references
+\renewcommand{\bibsection}{}\bibliographystyle{unsrtnat}
+\begin{multicols}{2}[\section*{References}]\raggedright
+\bibliography{references,references_local}
+\end{multicols}
+\end{document}

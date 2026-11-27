@@ -1,0 +1,147 @@
+{
+ "karate_top2": {
+  "degree": [
+   33,
+   0
+  ],
+  "betweenness": [
+   0,
+   33
+  ],
+  "closeness": [
+   0,
+   2
+  ],
+  "eigenvector": [
+   33,
+   0
+  ]
+ },
+ "karate_spread": {
+  "degree": [
+   6.437,
+   0.038
+  ],
+  "betweenness": [
+   6.426,
+   0.038
+  ],
+  "closeness": [
+   5.374,
+   0.036
+  ],
+  "eigenvector": [
+   6.437,
+   0.038
+  ],
+  "random": [
+   3.784,
+   0.048
+  ],
+  "greedy": [
+   6.437,
+   0.038
+  ]
+ },
+ "karate_greedy_seeds": [
+  33,
+  0
+ ],
+ "karate_pair_0_33": [
+  6.426,
+  0.038
+ ],
+ "karate_pair_33_0": [
+  6.437,
+  0.038
+ ],
+ "karate_nm": [
+  34,
+  78
+ ],
+ "karate_top2_closeness": [
+  0,
+  2
+ ],
+ "supply": {
+  "max_flow": 210,
+  "demand": 225,
+  "unmet": 15,
+  "satisfaction_pct": 93.33,
+  "cut_value": 210,
+  "cut_edges": [
+   [
+    "D1",
+    "M1"
+   ],
+   [
+    "D2",
+    "M3"
+   ],
+   [
+    "M2",
+    "SNK"
+   ],
+   [
+    "P3",
+    "D3"
+   ]
+  ],
+  "top_loss": [
+   "D2",
+   "P2"
+  ],
+  "loss_D2": 0.381,
+  "top_btw": [
+   "P2",
+   "D1"
+  ]
+ },
+ "supply_zero_btw_nodes": [
+  "M1",
+  "M2",
+  "M3",
+  "M4",
+  "S1",
+  "S2",
+  "S3",
+  "S4",
+  "S5"
+ ],
+ "supply_n_core": [
+  15,
+  18
+ ],
+ "ensemble": {
+  "min_maxflow": 94,
+  "nan_rho": 0,
+  "median_rho": 0.2744,
+  "zero_btw_nodes_per_net": [
+   7,
+   11
+  ],
+  "tied_loss_values_mean": 6.72,
+  "edges_per_net": [
+   22,
+   22
+  ],
+  "median_rho_plants_dcs_only": 0.3212,
+  "nan_mid": 2
+ },
+ "ministry": {
+  "after": 18,
+  "links_total": 27,
+  "hub_links": 16,
+  "non_hub_links": 11,
+  "hubs": 7,
+  "pmo_self_link": true
+ },
+ "tcut_rows": 144,
+ "tcut_columns": [
+  "sensor_a",
+  "sensor_b",
+  "static_node_conn",
+  "static_edge_conn",
+  "temporal_cut"
+ ]
+}

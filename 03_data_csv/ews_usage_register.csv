@@ -1,0 +1,6 @@
+result used,source in the EWS study,where used in this paper
+expected/nominal coverage of 9 designs on 13 design floods,ensemble_baselines.csv; EWS manuscript Table 'Eighteen designs at budget 8',Fig. ews_rules; text
+algebraic connectivity vs batch-A coverage,lambda2_vs_coverage.csv; EWS manuscript Section 'Why algebraic connectivity cannot rank designs',Fig. ews_lambda2; text
+144 of 287 statically 2-connected two-sensor designs have a timing-induced cut,timing_induced_cuts_pairs.csv; EWS manuscript Section 'Temporal cuts',text
+8.4% of bank and 97.8% of in-channel detections destroyed within confirmation,EWS manuscript Section 'Temporal warning feasibility in one flood',text
+failure-blind optimum loses all coverage after one relay failure (R00 is a temporal cut),EWS manuscript Section RQ1,text

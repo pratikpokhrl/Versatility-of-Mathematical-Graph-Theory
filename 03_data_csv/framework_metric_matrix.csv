@@ -1,0 +1,16 @@
+metric,social,management,engineering
+Degree,D,A,A
+Betweenness,A,X,A
+Closeness,A,A,A
+Eigenvector,D,A,X
+PageRank,A,A,X
+Shortest path,A,D,D
+Density,D,A,A
+Clustering coefficient,D,A,X
+Algebraic connectivity,A,A,A
+Kirchhoff index,X,A,A
+Minimum spanning tree,X,D,A
+Minimum cut / max flow,X,D,D
+Network efficiency,A,A,A
+Dominating set,A,D,A
+Set cover,A,D,D

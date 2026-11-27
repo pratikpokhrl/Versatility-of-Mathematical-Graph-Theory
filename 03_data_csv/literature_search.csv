@@ -1,0 +1,14 @@
+date,query_id,openalex_search,n_records
+2026-11-25,Q01 centrality assumptions,"""centrality"" AND ""network flow""",15447
+2026-11-25,Q02 algebraic connectivity robustness,"""algebraic connectivity"" AND robustness",1813
+2026-11-25,Q03 effective resistance,"""effective graph resistance"" OR ""Kirchhoff index""",1109
+2026-11-25,Q04 social influence diffusion,"(""influence maximization"" OR ""information diffusion"") AND ""social network""",16701
+2026-11-25,Q05 structural holes and social capital,"(""structural holes"" OR ""social capital"") AND network",268961
+2026-11-25,Q06 temporal networks,"""temporal network"" AND (reachability OR ""time-respecting"")",8708
+2026-11-25,Q07 supply chain network resilience,"""supply chain"" AND network AND resilience AND (centrality OR topology)",95032
+2026-11-25,Q08 critical infrastructure interdependence,"""critical infrastructure"" AND (interdependency OR interdependencies OR interdependent)",14637
+2026-11-25,Q09 multilayer network resilience,"""multilayer network"" AND (robustness OR resilience)",8427
+2026-11-25,Q10 flood early warning sensor network,"""early warning"" AND flood AND ""sensor network""",4185
+2026-11-25,Q11 sensor placement flood,"""sensor placement"" AND flood",1431
+2026-11-25,Q12 LoRa link reliability,LoRa AND (reliability OR coverage) AND link,15856
+2026-11-25,Q13 Nepal flood early warning,"Nepal AND flood AND ""early warning""",6405

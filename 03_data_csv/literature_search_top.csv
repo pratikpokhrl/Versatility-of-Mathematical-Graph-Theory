@@ -1,0 +1,391 @@
+query_id,list,year,title,venue,doi,cited_by
+Q01 centrality assumptions,cited_by_count,2003,The Structure and Function of Complex Networks,SIAM Review,10.1137/s003614450342480,21147
+Q01 centrality assumptions,cited_by_count,1999,Data clustering: a review,ACM Computing Surveys,10.1145/331499.331504,16266
+Q01 centrality assumptions,cited_by_count,2004,Finding and evaluating community structure in networks,Physical Review E,10.1103/physreve.69.026113,15937
+Q01 centrality assumptions,cited_by_count,2011,An Introduction to Propensity Score Methods for Reducing the Effects of Confounding in Observational Studies,Multivariate Behavioral Research,10.1080/00273171.2011.568786,13934
+Q01 centrality assumptions,cited_by_count,2010,Global threats to human water security and river biodiversity,Nature,10.1038/nature09440,8848
+Q01 centrality assumptions,cited_by_count,2003,An automated method for finding molecular complexes in large protein interaction networks,BMC Bioinformatics,10.1186/1471-2105-4-2,6822
+Q01 centrality assumptions,cited_by_count,2005,Centrality and network flow,Social Networks,10.1016/j.socnet.2004.11.008,4043
+Q01 centrality assumptions,cited_by_count,2012,Learning Hierarchical Features for Scene Labeling,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/tpami.2012.231,2999
+Q01 centrality assumptions,cited_by_count,2001,"Scientific collaboration networks. II. Shortest paths, weighted networks, and centrality","Physical review. E, Statistical physics, plasmas, fluids, and related interdisciplinary topics",10.1103/physreve.64.016132,2955
+Q01 centrality assumptions,cited_by_count,2004,Analysis of weighted networks,Physical Review E,10.1103/physreve.70.056131,2892
+Q01 centrality assumptions,cited_by_count,2005,A measure of betweenness centrality based on random walks,Social Networks,10.1016/j.socnet.2004.11.009,2846
+Q01 centrality assumptions,cited_by_count,2000,The click modular router,ACM Transactions on Computer Systems,10.1145/354871.354874,2575
+Q01 centrality assumptions,cited_by_count,2019,Applications of Deep Reinforcement Learning in Communications and Networking: A Survey,IEEE Communications Surveys & Tutorials,10.1109/comst.2019.2916583,2475
+Q01 centrality assumptions,cited_by_count,2008,Critical phenomena in complex networks,Reviews of Modern Physics,10.1103/revmodphys.80.1275,2469
+Q01 centrality assumptions,cited_by_count,2014,Reverse logistics and closed-loop supply chain: A comprehensive review to explore the future,European Journal of Operational Research,10.1016/j.ejor.2014.07.012,2461
+Q01 centrality assumptions,relevance_score,2005,Centrality and network flow,Social Networks,10.1016/j.socnet.2004.11.008,4043
+Q01 centrality assumptions,relevance_score,1991,Centrality in valued graphs: A measure of betweenness based on network flow,Social Networks,10.1016/0378-8733(91)90017-n,1242
+Q01 centrality assumptions,relevance_score,2026,Graph-Theoretic Models for Network Optimization,Stanzaleaf International Journal of Multidisciplinary Studies,10.67313/slijms.2026.47,3
+Q01 centrality assumptions,relevance_score,2024,Graph Theoretical Models for Enhancing Highway Connectivity and Safety in Vehicular Networks,Communications on Applied Nonlinear Analysis,10.52783/cana.v31.839,1
+Q01 centrality assumptions,relevance_score,2012,Modeling centrality measures in social network analysis using bi-criteria network flow optimization problems,European Journal of Operational Research,10.1016/j.ejor.2012.11.027,92
+Q01 centrality assumptions,relevance_score,2010,Routing betweenness centrality,Journal of the ACM,10.1145/1734213.1734219,179
+Q01 centrality assumptions,relevance_score,1998,Multi-commodity traffic assignment by continuum approximation of network flow with variable demand,Transportation Research Part B Methodological,10.1016/s0191-2615(98)00018-6,88
+Q01 centrality assumptions,relevance_score,2001,"Scientific collaboration networks. II. Shortest paths, weighted networks, and centrality","Physical review. E, Statistical physics, plasmas, fluids, and related interdisciplinary topics",10.1103/physreve.64.016132,2955
+Q01 centrality assumptions,relevance_score,2002,Phase unwrapping for large SAR interferograms: statistical segmentation and generalized network models,IEEE Transactions on Geoscience and Remote Sensing,10.1109/tgrs.2002.802453,950
+Q01 centrality assumptions,relevance_score,2019,"Measuring polycentricity via network flows, spatial interaction and percolation",Urban Studies,10.1177/0042098019832517,59
+Q01 centrality assumptions,relevance_score,2006,Entropy as a measure of centrality in networks characterized by path-transfer flow,Social Networks,10.1016/j.socnet.2006.10.001,133
+Q01 centrality assumptions,relevance_score,2013,Generalized Reduced-Form Auctions: A Network-Flow Approach,Econometrica,10.3982/ecta11405,76
+Q01 centrality assumptions,relevance_score,2022,Map equation centrality: community-aware centrality based on the map equation,Applied Network Science,10.1007/s41109-022-00477-9,32
+Q01 centrality assumptions,relevance_score,2013,Introducing a new centrality measure from the transportation network analysis in Greece,Annals of Operations Research,10.1007/s10479-013-1434-0,55
+Q01 centrality assumptions,relevance_score,2015,A Network Flow-based Analysis of Cognitive Reserve in Normal Ageing and Alzheimer’s Disease,Scientific Reports,10.1038/srep10057,60
+Q02 algebraic connectivity robustness,cited_by_count,2006,Finding community structure in networks using the eigenvectors of matrices,Physical Review E,10.1103/physreve.74.036104,5358
+Q02 algebraic connectivity robustness,cited_by_count,2014,Multilayer networks,Journal of Complex Networks,10.1093/comnet/cnu016,4274
+Q02 algebraic connectivity robustness,cited_by_count,2008,Synchronization in complex networks,Physics Reports,10.1016/j.physrep.2008.09.002,4078
+Q02 algebraic connectivity robustness,cited_by_count,2010,Spatial networks,Physics Reports,10.1016/j.physrep.2010.11.002,2978
+Q02 algebraic connectivity robustness,cited_by_count,2008,Kernel methods in machine learning,The Annals of Statistics,10.1214/009053607000000677,2905
+Q02 algebraic connectivity robustness,cited_by_count,2007,Characterization of complex networks: A survey of measurements,Advances In Physics,10.1080/00018730601170527,2779
+Q02 algebraic connectivity robustness,cited_by_count,2012,An Overview of Recent Progress in the Study of Distributed Multi-Agent Coordination,IEEE Transactions on Industrial Informatics,10.1109/tii.2012.2219061,2647
+Q02 algebraic connectivity robustness,cited_by_count,2019,Applications of Deep Reinforcement Learning in Communications and Networking: A Survey,IEEE Communications Surveys & Tutorials,10.1109/comst.2019.2916583,2475
+Q02 algebraic connectivity robustness,cited_by_count,2020,Networks beyond pairwise interactions: Structure and dynamics,Physics Reports,10.1016/j.physrep.2020.05.004,2290
+Q02 algebraic connectivity robustness,cited_by_count,2009,Community Structure in Large Networks: Natural Cluster Sizes and the Absence of Large Well-Defined Clusters,Internet Mathematics,10.1080/15427951.2009.10129177,2179
+Q02 algebraic connectivity robustness,cited_by_count,2014,Graph based anomaly detection and description: a survey,Data Mining and Knowledge Discovery,10.1007/s10618-014-0365-y,2016
+Q02 algebraic connectivity robustness,cited_by_count,1995,Log-Periodogram Regression of Time Series with Long Range Dependence,The Annals of Statistics,10.1214/aos/1176324636,1358
+Q02 algebraic connectivity robustness,cited_by_count,2010,Finite-Time Consensus Problems for Networks of Dynamic Agents,IEEE Transactions on Automatic Control,10.1109/tac.2010.2041610,1204
+Q02 algebraic connectivity robustness,cited_by_count,2009,Second-Order Consensus for Multiagent Systems With Directed Topologies and Nonlinear Dynamics,IEEE Transactions on Systems Man and Cybernetics Part B (Cybernetics),10.1109/tsmcb.2009.2031624,1152
+Q02 algebraic connectivity robustness,cited_by_count,2011,For the Grid and Through the Grid: The Role of Power Line Communications in the Smart Grid,Proceedings of the IEEE,10.1109/jproc.2011.2109670,1147
+Q02 algebraic connectivity robustness,relevance_score,2012,Optimizing algebraic connectivity by edge rewiring,Applied Mathematics and Computation,10.1016/j.amc.2012.11.002,114
+Q02 algebraic connectivity robustness,relevance_score,2014,Algebraic connectivity of interdependent networks,Physica A Statistical Mechanics and its Applications,10.1016/j.physa.2014.02.043,79
+Q02 algebraic connectivity robustness,relevance_score,2015,Robustness and Algebraic Connectivity of Random Interdependent Networks,IFAC-PapersOnLine,10.1016/j.ifacol.2015.10.339,36
+Q02 algebraic connectivity robustness,relevance_score,2023,Robust Algebraic Connectivity,Programming and Computer Software,10.1134/s0361768823060051,2
+Q02 algebraic connectivity robustness,relevance_score,2023,ROBUST ALGEBRAIC CONNECTIVITY,Программирование,10.31857/s0132347423060067,0
+Q02 algebraic connectivity robustness,relevance_score,2004,Flocking Agents with Varying Interconnection Topology,,,9
+Q02 algebraic connectivity robustness,relevance_score,2024,Adaptive connectivity control in networked multi-agent systems: A distributed approach,PLoS ONE,10.1371/journal.pone.0314642,12
+Q02 algebraic connectivity robustness,relevance_score,2013,Algebraic Connectivity Maximization for Air Transportation Networks,IEEE Transactions on Intelligent Transportation Systems,10.1109/tits.2013.2284913,64
+Q02 algebraic connectivity robustness,relevance_score,2023,Characterization of expansion-related properties of modular graphs,Discrete Applied Mathematics,10.1016/j.dam.2023.06.002,8
+Q02 algebraic connectivity robustness,relevance_score,2021,Consensus Indices of Two-Layered Multi-Star Networks: An Application of Laplacian Spectrum,Frontiers in Physics,10.3389/fphy.2021.803941,8
+Q02 algebraic connectivity robustness,relevance_score,2014,Distributed Estimation and Control of Algebraic Connectivity Over Random Graphs,IEEE Transactions on Signal Processing,10.1109/tsp.2014.2355778,81
+Q02 algebraic connectivity robustness,relevance_score,2024,Optimal Robust Network Design: Formulations and Algorithms for Maximizing Algebraic Connectivity,IEEE Transactions on Control of Network Systems,10.1109/tcns.2024.3431408,21
+Q02 algebraic connectivity robustness,relevance_score,2026,Graph-theoretic optimization models for connectivity enhancement in interconnected engineering networks,Minimax Theory and its Applications,,0
+Q02 algebraic connectivity robustness,relevance_score,2014,Cost-efficient algebraic connectivity optimisation of backbone networks,Optical Switching and Networking,10.1016/j.osn.2014.05.003,28
+Q02 algebraic connectivity robustness,relevance_score,2009,Distributed Motion Constraints for Algebraic Connectivity of Robotic Networks,Journal of Intelligent & Robotic Systems,10.1007/s10846-009-9328-8,66
+Q03 effective resistance,cited_by_count,1996,The Quasi-Wiener and the Kirchhoff Indices Coincide,Journal of Chemical Information and Computer Sciences,10.1021/ci960007t,373
+Q03 effective resistance,cited_by_count,2006,Resistance distance and the normalized Laplacian spectrum,Discrete Applied Mathematics,10.1016/j.dam.2006.09.008,368
+Q03 effective resistance,cited_by_count,2021,Adversarial Attacks and Defenses on Graphs,ACM SIGKDD Explorations Newsletter,10.1145/3447556.3447566,359
+Q03 effective resistance,cited_by_count,2011,Effective graph resistance,Linear Algebra and its Applications,10.1016/j.laa.2011.02.024,359
+Q03 effective resistance,cited_by_count,2015,A Critical Review of Robustness in Power Grids Using Complex Networks Concepts,Energies,10.3390/en8099211,319
+Q03 effective resistance,cited_by_count,2020,Metrics for graph comparison: A practitioner’s guide,PLoS ONE,10.1371/journal.pone.0228728,271
+Q03 effective resistance,cited_by_count,2013,Copper pathology in vulnerable brain regions in Parkinson's disease,Neurobiology of Aging,10.1016/j.neurobiolaging.2013.09.034,259
+Q03 effective resistance,cited_by_count,2012,A survey of Nordhaus–Gaddum type relations,Discrete Applied Mathematics,10.1016/j.dam.2011.12.018,221
+Q03 effective resistance,cited_by_count,2016,Mathematical aspects of Wiener index,Ars Mathematica Contemporanea,10.26493/1855-3974.795.ebf,187
+Q03 effective resistance,cited_by_count,2022,Graph Vulnerability and Robustness: A Survey,IEEE Transactions on Knowledge and Data Engineering,10.1109/tkde.2022.3163672,182
+Q03 effective resistance,cited_by_count,2001,Resistance‐distance matrix: A computational algorithm and its application,International Journal of Quantum Chemistry,10.1002/qua.10057,173
+Q03 effective resistance,cited_by_count,2015,Visualizing the Electrical Structure of Power Systems,IEEE Systems Journal,10.1109/jsyst.2015.2427994,162
+Q03 effective resistance,cited_by_count,2006,Resistance distance and Kirchhoff index in circulant graphs,International Journal of Quantum Chemistry,10.1002/qua.21068,156
+Q03 effective resistance,cited_by_count,2016,Minimizing Kirchhoff index among graphs with a given vertex bipartiteness,Applied Mathematics and Computation,10.1016/j.amc.2016.06.017,154
+Q03 effective resistance,cited_by_count,2017,Multi-criteria robustness analysis of metro networks,Physica A Statistical Mechanics and its Applications,10.1016/j.physa.2017.01.072,148
+Q03 effective resistance,relevance_score,2008,A note on Kirchhoff index,Chemical Physics Letters,10.1016/j.cplett.2008.02.060,106
+Q03 effective resistance,relevance_score,2014,The Kirchhoff index of subdivisions of graphs,Discrete Applied Mathematics,10.1016/j.dam.2014.02.015,59
+Q03 effective resistance,relevance_score,2007,Kirchhoff index of linear hexagonal chains,International Journal of Quantum Chemistry,10.1002/qua.21537,121
+Q03 effective resistance,relevance_score,2006,Resistance distance and Kirchhoff index in circulant graphs,International Journal of Quantum Chemistry,10.1002/qua.21068,156
+Q03 effective resistance,relevance_score,2000,Closed-form formulas for Kirchhoff index,International Journal of Quantum Chemistry,10.1002/1097-461x(2001)81:2<135::aid-qua4>3.0.co;2-g,124
+Q03 effective resistance,relevance_score,2009,Kirchhoff index of composite graphs,Discrete Applied Mathematics,10.1016/j.dam.2009.03.007,108
+Q03 effective resistance,relevance_score,2008,On resistance-distance and Kirchhoff index,Journal of Mathematical Chemistry,10.1007/s10910-008-9459-3,88
+Q03 effective resistance,relevance_score,2011,Resistance distances and the Kirchhoff index in Cayley graphs,Discrete Applied Mathematics,10.1016/j.dam.2011.06.027,87
+Q03 effective resistance,relevance_score,2008,A formula for the Kirchhoff index,International Journal of Quantum Chemistry,10.1002/qua.21588,59
+Q03 effective resistance,relevance_score,2016,Minimizing Kirchhoff index among graphs with a given vertex bipartiteness,Applied Mathematics and Computation,10.1016/j.amc.2016.06.017,154
+Q03 effective resistance,relevance_score,2023,Minimizing the effective graph resistance by adding links is NP-hard,Operations Research Letters,10.1016/j.orl.2023.10.002,18
+Q03 effective resistance,relevance_score,2012,Bounds for the Kirchhoff index via majorization techniques,Journal of Mathematical Chemistry,10.1007/s10910-012-0103-x,62
+Q03 effective resistance,relevance_score,2015,Complete characterization of bicyclic graphs with minimal Kirchhoff index,Discrete Applied Mathematics,10.1016/j.dam.2015.07.001,98
+Q03 effective resistance,relevance_score,2018,"Kirchhoff index, multiplicative degree‐Kirchhoff index and spanning trees of the linear crossed hexagonal chains",International Journal of Quantum Chemistry,10.1002/qua.25787,49
+Q03 effective resistance,relevance_score,2009,Kirchhoff Indexes of a network,Linear Algebra and its Applications,10.1016/j.laa.2009.05.032,36
+Q04 social influence diffusion,cited_by_count,1973,The Strength of Weak Ties,American Journal of Sociology,10.1086/225469,54792
+Q04 social influence diffusion,cited_by_count,2007,The Benefits of Facebook “Friends:” Social Capital and College Students’ Use of Online Social Network Sites,Journal of Computer-Mediated Communication,10.1111/j.1083-6101.2007.00367.x,13191
+Q04 social influence diffusion,cited_by_count,2009,Community detection in graphs,Physics Reports,10.1016/j.physrep.2009.11.002,13076
+Q04 social influence diffusion,cited_by_count,2017,Fake News Detection on Social Media: A Data Mining Perspective,ACM SIGKDD Explorations Newsletter,10.1145/3137597.3137600,4943
+Q04 social influence diffusion,cited_by_count,2015,Epidemic processes in complex networks,Reviews of Modern Physics,10.1103/revmodphys.87.925,4290
+Q04 social influence diffusion,cited_by_count,2014,Multilayer networks,Journal of Complex Networks,10.1093/comnet/cnu016,4274
+Q04 social influence diffusion,cited_by_count,2010,Identification of influential spreaders in complex networks,Nature Physics,10.1038/nphys1746,3637
+Q04 social influence diffusion,cited_by_count,2012,Temporal networks,Physics Reports,10.1016/j.physrep.2012.03.001,3575
+Q04 social influence diffusion,cited_by_count,2021,The echo chamber effect on social media,Proceedings of the National Academy of Sciences,10.1073/pnas.2023301118,3567
+Q04 social influence diffusion,cited_by_count,1987,Social Ties and Word-of-Mouth Referral Behavior,Journal of Consumer Research,10.1086/209118,3107
+Q04 social influence diffusion,cited_by_count,2020,The COVID-19 social media infodemic,Scientific Reports,10.1038/s41598-020-73510-5,2941
+Q04 social influence diffusion,cited_by_count,2016,The rise of social bots,Communications of the ACM,10.1145/2818717,2914
+Q04 social influence diffusion,cited_by_count,2005,A measure of betweenness centrality based on random walks,Social Networks,10.1016/j.socnet.2004.11.009,2846
+Q04 social influence diffusion,cited_by_count,2001,Instrumental Variables and the Search for Identification: From Supply and Demand to Natural Experiments,The Journal of Economic Perspectives,10.1257/jep.15.4.69,2839
+Q04 social influence diffusion,cited_by_count,2001,Talk of the Network: A Complex Systems Look at the Underlying Process of Word-of-Mouth,Marketing Letters,10.1023/a:1011122126881,2473
+Q04 social influence diffusion,relevance_score,2020,A survey on influence maximization in a social network,Knowledge and Information Systems,10.1007/s10115-020-01461-4,322
+Q04 social influence diffusion,relevance_score,2022,Influence maximization in social networks using graph embedding and graph neural network,Information Sciences,10.1016/j.ins.2022.06.075,305
+Q04 social influence diffusion,relevance_score,2014,CIM: Community-Based Influence Maximization in Social Networks,ACM Transactions on Intelligent Systems and Technology,10.1145/2532549,218
+Q04 social influence diffusion,relevance_score,2018,Influence maximization in social networks based on TOPSIS,Expert Systems with Applications,10.1016/j.eswa.2018.05.001,107
+Q04 social influence diffusion,relevance_score,2022,Influence maximization in social networks using transfer learning via graph-based LSTM,Expert Systems with Applications,10.1016/j.eswa.2022.118770,126
+Q04 social influence diffusion,relevance_score,2017,DDSE: A novel evolutionary algorithm based on degree-descending search strategy for influence maximization in social networks,Journal of Network and Computer Applications,10.1016/j.jnca.2017.12.003,154
+Q04 social influence diffusion,relevance_score,2025,A survey on information diffusion and competitive influence maximization in social networks,Social Network Analysis and Mining,10.1007/s13278-025-01459-2,26
+Q04 social influence diffusion,relevance_score,2024,Influence Maximization in Social Network using Community Detection and Node Modularity,International Journal of Performability Engineering,10.23940/ijpe.24.09.p3.552562,112
+Q04 social influence diffusion,relevance_score,2017,Activity Maximization by Effective Information Diffusion in Social Networks,IEEE Transactions on Knowledge and Data Engineering,10.1109/tkde.2017.2740284,75
+Q04 social influence diffusion,relevance_score,2017,Predicting information diffusion probabilities in social networks: A Bayesian networks based approach,Knowledge-Based Systems,10.1016/j.knosys.2017.07.003,81
+Q04 social influence diffusion,relevance_score,2021,On the Fairness of Time-Critical Influence Maximization in Social Networks,IEEE Transactions on Knowledge and Data Engineering,10.1109/tkde.2021.3120561,78
+Q04 social influence diffusion,relevance_score,2019,LAPSO-IM: A learning-based influence maximization approach for social networks,Applied Soft Computing,10.1016/j.asoc.2019.105554,108
+Q04 social influence diffusion,relevance_score,2019,Community-based influence maximization for viral marketing,Applied Intelligence,10.1007/s10489-018-1387-8,138
+Q04 social influence diffusion,relevance_score,2018,Study on Information Diffusion Analysis in Social Networks and Its Applications,Machine Intelligence Research,10.1007/s11633-018-1124-0,57
+Q04 social influence diffusion,relevance_score,2021,IM-ELPR: Influence maximization in social networks using label propagation based community structure,Applied Intelligence,10.1007/s10489-021-02266-w,73
+Q05 structural holes and social capital,cited_by_count,2007,"Social Network Sites: Definition, History, and Scholarship",Journal of Computer-Mediated Communication,10.1111/j.1083-6101.2007.00393.x,24695
+Q05 structural holes and social capital,cited_by_count,2009,Fostering implementation of health services research findings into practice: a consolidated framework for advancing implementation science,Implementation Science,10.1186/1748-5908-4-50,16799
+Q05 structural holes and social capital,cited_by_count,2007,The Benefits of Facebook “Friends:” Social Capital and College Students’ Use of Online Social Network Sites,Journal of Computer-Mediated Communication,10.1111/j.1083-6101.2007.00367.x,13191
+Q05 structural holes and social capital,cited_by_count,2008,Technology Acceptance Model 3 and a Research Agenda on Interventions,Decision Sciences,10.1111/j.1540-5915.2008.00192.x,12030
+Q05 structural holes and social capital,cited_by_count,2016,The future of employment: How susceptible are jobs to computerisation?,Technological Forecasting and Social Change,10.1016/j.techfore.2016.08.019,11688
+Q05 structural holes and social capital,cited_by_count,1983,The Strength of Weak Ties: A Network Theory Revisited,Sociological Theory,10.2307/202051,10229
+Q05 structural holes and social capital,cited_by_count,2014,Changes in the global value of ecosystem services,Global Environmental Change,10.1016/j.gloenvcha.2014.04.002,7792
+Q05 structural holes and social capital,cited_by_count,2005,Open for innovation: the role of openness in explaining innovation performance among U.K. manufacturing firms,Strategic Management Journal,10.1002/smj.507,7714
+Q05 structural holes and social capital,cited_by_count,1992,"A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades",Journal of Political Economy,10.1086/261849,7702
+Q05 structural holes and social capital,cited_by_count,1998,SOCIAL CAPITAL AND VALUE CREATION: THE ROLE OF INTRAFIRM NETWORKS.,Academy of Management Journal,10.5465/257085,7363
+Q05 structural holes and social capital,cited_by_count,2004,Structural Holes and Good Ideas,American Journal of Sociology,10.1086/421787,7135
+Q05 structural holes and social capital,cited_by_count,2011,The Business Model: Recent Developments and Future Research,Journal of Management,10.2139/ssrn.1674384,7099
+Q05 structural holes and social capital,cited_by_count,1998,Social capital and economic development: Toward a theoretical synthesis and policy framework,Theory and Society,10.1023/a:1006884930135,6840
+Q05 structural holes and social capital,cited_by_count,2000,"Social Capital: Implications for Development Theory, Research, and Policy",The World Bank Research Observer,10.1093/wbro/15.2.225,6264
+Q05 structural holes and social capital,cited_by_count,2000,"Collaboration Networks, Structural Holes, and Innovation: A Longitudinal Study",Administrative Science Quarterly,10.2307/2667105,6172
+Q05 structural holes and social capital,relevance_score,1997,"Social Capital, Structural Holes and the Formation of an Industry Network",Organization Science,10.1287/orsc.8.2.109,2082
+Q05 structural holes and social capital,relevance_score,2000,The Network Structure Of Social Capital,Research in Organizational Behavior,10.1016/s0191-3085(00)22009-1,5177
+Q05 structural holes and social capital,relevance_score,2000,"Trapped in Your Own Net? Network Cohesion, Structural Holes, and the Adaptation of Social Capital",Organization Science,10.1287/orsc.11.2.183.12514,1793
+Q05 structural holes and social capital,relevance_score,2004,Structural Holes and Good Ideas,American Journal of Sociology,10.1086/421787,7135
+Q05 structural holes and social capital,relevance_score,1998,THE GENDER OF SOCIAL CAPITAL,Rationality and Society,10.1177/104346398010001001,1046
+Q05 structural holes and social capital,relevance_score,1997,The Contingent Value of Social Capital,Administrative Science Quarterly,10.2307/2393923,4223
+Q05 structural holes and social capital,relevance_score,2001,A SOCIAL CAPITAL THEORY OF CAREER SUCCESS.,Academy of Management Journal,10.5465/3069452,3041
+Q05 structural holes and social capital,relevance_score,2000,The Social Capital of French and American Managers,Organization Science,10.1287/orsc.11.2.123.12506,382
+Q05 structural holes and social capital,relevance_score,2007,When Brokers May Not Work: The Cultural Contingency of Social Capital in Chinese High-tech Firms,Administrative Science Quarterly,10.2189/asqu.52.1.1,771
+Q05 structural holes and social capital,relevance_score,2006,Entrepreneurial Success through Networks and Social Capital: Exploratory Considerations from GEM Research in New Zealand,Journal of Small Business & Entrepreneurship,10.1080/08276331.2006.10593359,36
+Q05 structural holes and social capital,relevance_score,2004,Second generation science parks: from structural holes jockeys to social capital catalysts of the knowledge society,Technovation,10.1016/j.technovation.2004.03.003,284
+Q05 structural holes and social capital,relevance_score,2005,"Social Capital, Networks, and Knowledge Transfer",Academy of Management Review,10.5465/amr.2005.15281445,4914
+Q05 structural holes and social capital,relevance_score,2007,From Human Capital to Social Capital: A Longitudinal Study of Technology–Based Academic Entrepreneurs,Entrepreneurship Theory and Practice,10.1111/j.1540-6520.2007.00203.x,761
+Q05 structural holes and social capital,relevance_score,2004,NETWORK MEMORY: THE INFLUENCE OF PAST AND CURRENT NETWORKS ON PERFORMANCE.,Academy of Management Journal,10.5465/20159629,547
+Q05 structural holes and social capital,relevance_score,2012,Social capital in the international operations of family SMEs,Journal of Small Business and Enterprise Development,10.1108/14626001211196398,96
+Q06 temporal networks,cited_by_count,2015,Epidemic processes in complex networks,Reviews of Modern Physics,10.1103/revmodphys.87.925,4290
+Q06 temporal networks,cited_by_count,2014,Multilayer networks,Journal of Complex Networks,10.1093/comnet/cnu016,4274
+Q06 temporal networks,cited_by_count,2012,Temporal networks,Physics Reports,10.1016/j.physrep.2012.03.001,3575
+Q06 temporal networks,cited_by_count,2003,From Efficient Markets Theory to Behavioral Finance,The Journal of Economic Perspectives,10.1257/089533003321164967,3075
+Q06 temporal networks,cited_by_count,2020,A Survey of Autonomous Driving: Common Practices and Emerging Technologies,IEEE Access,10.1109/access.2020.2983149,2619
+Q06 temporal networks,cited_by_count,2016,Community detection in networks: A user guide,Physics Reports,10.1016/j.physrep.2016.09.002,2538
+Q06 temporal networks,cited_by_count,2020,Deep Facial Expression Recognition: A Survey,IEEE Transactions on Affective Computing,10.1109/taffc.2020.2981446,2525
+Q06 temporal networks,cited_by_count,2020,Deep Learning for Image Super-Resolution: A Survey,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/tpami.2020.2982166,2390
+Q06 temporal networks,cited_by_count,2019,Graph convolutional networks: a comprehensive review,Computational Social Networks,10.1186/s40649-019-0069-y,2292
+Q06 temporal networks,cited_by_count,2020,Networks beyond pairwise interactions: Structure and dynamics,Physics Reports,10.1016/j.physrep.2020.05.004,2290
+Q06 temporal networks,cited_by_count,2003,Measurement-based quantum computation on cluster states,Physical Review A,10.1103/physreva.68.022312,1961
+Q06 temporal networks,cited_by_count,2022,Graph neural network for traffic forecasting: A survey,Expert Systems with Applications,10.1016/j.eswa.2022.117921,1751
+Q06 temporal networks,cited_by_count,2017,Statistical physics of human cooperation,Physics Reports,10.1016/j.physrep.2017.05.004,1718
+Q06 temporal networks,cited_by_count,2019,What do centrality measures measure in psychological networks?,Journal of Abnormal Psychology,10.1037/abn0000446,1572
+Q06 temporal networks,cited_by_count,2020,EvolveGCN: Evolving Graph Convolutional Networks for Dynamic Graphs,AAAI Publications (The Association for the Advancement of Artificial Intelligence (AAAI)),10.1609/aaai.v34i04.5984,1475
+Q06 temporal networks,relevance_score,2016,"Spatio-temporal networks: reachability, centrality and robustness",Royal Society Open Science,10.1098/rsos.160196,117
+Q06 temporal networks,relevance_score,2019,Concurrency and reachability in treelike temporal networks,Physical review. E,10.1103/physreve.100.062305,9
+Q06 temporal networks,relevance_score,2012,Towards a temporal network analysis of interactive WiFi users,Europhysics Letters (EPL),10.1209/0295-5075/98/68002,60
+Q06 temporal networks,relevance_score,2022,Directed percolation in random temporal network models with heterogeneities,Physical review. E,10.1103/physreve.105.054313,17
+Q06 temporal networks,relevance_score,2002,Connectivity and Inference Problems for Temporal Networks,Journal of Computer and System Sciences,10.1006/jcss.2002.1829,437
+Q06 temporal networks,relevance_score,2024,On the reachability and controllability of temporal continuous-time linear networks: A generic analysis,Automatica,10.1016/j.automatica.2024.111741,20
+Q06 temporal networks,relevance_score,2024,"Simple, strict, proper, happy: A study of reachability in temporal graphs",Theoretical Computer Science,10.1016/j.tcs.2024.114434,41
+Q06 temporal networks,relevance_score,2012,Temporal networks,Physics Reports,10.1016/j.physrep.2012.03.001,3575
+Q06 temporal networks,relevance_score,2013,Algebraic structures for dynamic networks,Journal of Mathematical Psychology,10.1016/j.jmp.2013.11.002,12
+Q06 temporal networks,relevance_score,2017,The fundamental advantages of temporal networks,Science,10.1126/science.aai7488,540
+Q06 temporal networks,relevance_score,2018,Temporal Network Optimization Subject to Connectivity Constraints,Algorithmica,10.1007/s00453-018-0478-6,107
+Q06 temporal networks,relevance_score,2026,Modeling memory in time-respecting paths on temporal networks,EPJ Data Science,10.1140/epjds/s13688-026-00663-0,2
+Q06 temporal networks,relevance_score,2015,Modern temporal network theory: a colloquium,The European Physical Journal B,10.1140/epjb/e2015-60657-4,863
+Q06 temporal networks,relevance_score,2013,Betweenness Preference: Quantifying Correlations in the Topological Dynamics of Temporal Networks,Physical Review Letters,10.1103/physrevlett.110.198701,157
+Q06 temporal networks,relevance_score,2012,Random walks on temporal networks,Physical Review E,10.1103/physreve.85.056115,300
+Q07 supply chain network resilience,cited_by_count,2016,The Circular Economy – A new sustainability paradigm?,Journal of Cleaner Production,10.1016/j.jclepro.2016.12.048,14428
+Q07 supply chain network resilience,cited_by_count,2004,Building the Resilient Supply Chain,The International Journal of Logistics Management,10.1108/09574090410700275,5608
+Q07 supply chain network resilience,cited_by_count,2019,Automation and New Tasks: How Technology Displaces and Reinstates Labor,The Journal of Economic Perspectives,10.1257/jep.33.2.3,4269
+Q07 supply chain network resilience,cited_by_count,2009,Deciphering the Liquidity and Credit Crunch 2007–2008,The Journal of Economic Perspectives,10.1257/jep.23.1.77,4214
+Q07 supply chain network resilience,cited_by_count,2012,Business models for sustainable innovation: state-of-the-art and steps towards a research agenda,Journal of Cleaner Production,10.1016/j.jclepro.2012.07.007,3595
+Q07 supply chain network resilience,cited_by_count,2004,The Capital Asset Pricing Model: Theory and Evidence,The Journal of Economic Perspectives,10.1257/0895330042162430,3584
+Q07 supply chain network resilience,cited_by_count,2021,"Industry 4.0 and Industry 5.0—Inception, conception and perception",Journal of Manufacturing Systems,10.1016/j.jmsy.2021.10.006,3527
+Q07 supply chain network resilience,cited_by_count,2012,Smart cities of the future,The European Physical Journal Special Topics,10.1140/epjst/e2012-01703-3,3509
+Q07 supply chain network resilience,cited_by_count,2022,"Cancer treatment and survivorship statistics, 2022",CA A Cancer Journal for Clinicians,10.3322/caac.21731,3329
+Q07 supply chain network resilience,cited_by_count,2007,Firms in International Trade,The Journal of Economic Perspectives,10.1257/jep.21.3.105,3290
+Q07 supply chain network resilience,cited_by_count,2020,Viability of intertwined supply networks: extending the supply chain resilience angles towards survivability. A position paper motivated by COVID-19 outbreak,International Journal of Production Research,10.1080/00207543.2020.1750727,3161
+Q07 supply chain network resilience,cited_by_count,2023,"On the Road to 6G: Visions, Requirements, Key Technologies, and Testbeds",IEEE Communications Surveys & Tutorials,10.1109/comst.2023.3249835,3093
+Q07 supply chain network resilience,cited_by_count,1986,Multiple nuclear factors interact with the immunoglobulin enhancer sequences,Cell,10.1016/0092-8674(86)90346-6,3084
+Q07 supply chain network resilience,cited_by_count,2020,Predicting the impacts of epidemic outbreaks on global supply chains: A simulation-based analysis on the coronavirus outbreak (COVID-19/SARS-CoV-2) case,Transportation Research Part E Logistics and Transportation Review,10.1016/j.tre.2020.101922,2949
+Q07 supply chain network resilience,cited_by_count,2016,Critical analysis of Big Data challenges and analytical methods,Journal of Business Research,10.1016/j.jbusres.2016.08.001,2827
+Q07 supply chain network resilience,relevance_score,2020,Assessment of pre and post-disaster supply chain resilience based on network structural parameters with CVaR as a risk measure,International Journal of Production Economics,10.1016/j.ijpe.2020.107655,206
+Q07 supply chain network resilience,relevance_score,2024,Supply Chain Plasticity: A Responsive Network Capability to Ensure Resilience,Journal of Business Logistics,10.1111/jbl.12398,46
+Q07 supply chain network resilience,relevance_score,2018,Topological attributes of network resilience: A study in water distribution systems,Water Research,10.1016/j.watres.2018.06.048,233
+Q07 supply chain network resilience,relevance_score,2026,Optimizing Resilience Using Network Structural Parameters for Reconfigurable Supply Chains,International journal of industrial engineering,,0
+Q07 supply chain network resilience,relevance_score,2025,Topological Resilience of Shipping Alliances in Maritime Transportation Networks,Logistics,10.3390/logistics9010006,16
+Q07 supply chain network resilience,relevance_score,2021,How does the position of firms in the supply chain affect their performance? An empirical study,Applied Network Science,10.1007/s41109-021-00364-9,38
+Q07 supply chain network resilience,relevance_score,2019,A framework to assess the resilience of farming systems,Agricultural Systems,10.1016/j.agsy.2019.102656,1113
+Q07 supply chain network resilience,relevance_score,2022,Connected and extracted: Understanding how centrality in the global wheat supply chain affects global hunger using a network approach,PLoS ONE,10.1371/journal.pone.0269891,29
+Q07 supply chain network resilience,relevance_score,2025,Leveraging graph neural networks and multi-agent reinforcement learning for inventory control in supply chains,Computers & Chemical Engineering,10.1016/j.compchemeng.2025.109111,68
+Q07 supply chain network resilience,relevance_score,2026,Assessing supply network reachability and centrality for organizational resilience in the US pharmaceutical industry,International Journal of Physical Distribution & Logistics Management,10.1108/ijpdlm-06-2025-0309,4
+Q07 supply chain network resilience,relevance_score,2021,Preliminary lessons from COVID-19 disruptions of small-scale fishery supply chains,World Development,10.1016/j.worlddev.2021.105473,158
+Q07 supply chain network resilience,relevance_score,2024,"The Circular Economy: The Butterfly Diagram, Systems Theory and the Economic Pluriverse",Journal of Circular Economy,10.55845/lixe9236,19
+Q07 supply chain network resilience,relevance_score,2026,Research on Network Status and Transformation Path Design of Manufacturing Enterprises Under the Impact of International Supply Chains,Advanced Electromagnetics,10.7716/aem.v15i3.4062,0
+Q07 supply chain network resilience,relevance_score,2023,"An overview of the impact of additive manufacturing on supply chain, reshoring, and sustainability",Cleaner Logistics and Supply Chain,10.1016/j.clscn.2023.100103,159
+Q07 supply chain network resilience,relevance_score,2024,Examining the Contribution of Logistics and Supply Chain in Boosting Oman’s Trade Network,Economies,10.3390/economies12030070,38
+Q08 critical infrastructure interdependence,cited_by_count,2016,"Global, regional, and national life expectancy, all-cause mortality, and cause-specific mortality for 249 causes of death, 1980–2015: a systematic analysis for ",The Lancet,10.1016/s0140-6736(16)31012-1,8008
+Q08 critical infrastructure interdependence,cited_by_count,2019,Organizational resilience: a capability-based conceptualization,BuR - Business Research,10.1007/s40685-019-0085-7,3724
+Q08 critical infrastructure interdependence,cited_by_count,2014,Trends in Microgrid Control,IEEE Transactions on Smart Grid,10.1109/tsg.2013.2295514,3692
+Q08 critical infrastructure interdependence,cited_by_count,2001,"Identifying, understanding, and analyzing critical infrastructure interdependencies",IEEE Control Systems,10.1109/37.969131,3602
+Q08 critical infrastructure interdependence,cited_by_count,2019,"A Tutorial on UAVs for Wireless Networks: Applications, Challenges, and Open Problems",IEEE Communications Surveys & Tutorials,10.1109/comst.2019.2902862,3353
+Q08 critical infrastructure interdependence,cited_by_count,2016,Critical analysis of Big Data challenges and analytical methods,Journal of Business Research,10.1016/j.jbusres.2016.08.001,2827
+Q08 critical infrastructure interdependence,cited_by_count,2015,Risk assessment and risk management: Review of recent advances on their foundation,European Journal of Operational Research,10.1016/j.ejor.2015.12.023,2602
+Q08 critical infrastructure interdependence,cited_by_count,2010,Modeling a Paradigm Shift: From Producer Innovation to User and Open Collaborative Innovation,Organization Science,10.2139/ssrn.1502864,1674
+Q08 critical infrastructure interdependence,cited_by_count,2013,Review on modeling and simulation of interdependent critical infrastructure systems,Reliability Engineering & System Safety,10.1016/j.ress.2013.06.040,1629
+Q08 critical infrastructure interdependence,cited_by_count,2013,Resilience as embedded neoliberalism: a governmentality approach,Resilience,10.1080/21693293.2013.765741,1473
+Q08 critical infrastructure interdependence,cited_by_count,2014,A survey of emerging threats in cybersecurity,Journal of Computer and System Sciences,10.1016/j.jcss.2014.02.005,1208
+Q08 critical infrastructure interdependence,cited_by_count,2008,Reliability engineering: Old problems and new challenges,Reliability Engineering & System Safety,10.1016/j.ress.2008.06.002,1063
+Q08 critical infrastructure interdependence,cited_by_count,2019,The Economic Impacts of Natural Disasters: A Review of Models and Empirical Studies,Review of Environmental Economics and Policy,10.1093/reep/rez004,1025
+Q08 critical infrastructure interdependence,cited_by_count,2016,Amazon's Antitrust Paradox,The Yale Law Journal,,1017
+Q08 critical infrastructure interdependence,cited_by_count,2018,"A Survey on Low Latency Towards 5G: RAN, Core Network and Caching Solutions",IEEE Communications Surveys & Tutorials,10.1109/comst.2018.2841349,1002
+Q08 critical infrastructure interdependence,relevance_score,2016,Cascading Failures in Interdependent Infrastructures: An Interdependent Markov-Chain Approach,IEEE Transactions on Smart Grid,10.1109/tsg.2016.2539823,151
+Q08 critical infrastructure interdependence,relevance_score,2006,Chapter 35: Critical Infrastructure and Interdependency,,,12
+Q08 critical infrastructure interdependence,relevance_score,2017,Interdependencies in Critical Infrastructure Modeling,ACM SIGMETRICS Performance Evaluation Review,10.1145/3152042.3152073,3
+Q08 critical infrastructure interdependence,relevance_score,2013,Trust Based Interdependency Weighting for On-Line Risk Monitoring in Interdependent Critical Infrastructures,International Journal of Secure Software Engineering,10.4018/ijsse.2013100103,4
+Q08 critical infrastructure interdependence,relevance_score,2012,Chapter 20: Critical Infrastructure and Interdependency Revisited,,,2
+Q08 critical infrastructure interdependence,relevance_score,2020,"Assessing resilience of healthcare infrastructure exposed to COVID-19: emerging risks, resilience indicators, interdependencies and international standards",Environment Systems & Decisions,10.1007/s10669-020-09779-8,130
+Q08 critical infrastructure interdependence,relevance_score,2007,Critical infrastructure and systemic vulnerability: Towards a planning framework,Safety Science,10.1016/j.ssci.2006.07.007,164
+Q08 critical infrastructure interdependence,relevance_score,2012,Chapter 35: Critical Infrastructure and Interdependency (Updated version),,,0
+Q08 critical infrastructure interdependence,relevance_score,2012,A Risk Based Modeling of Interdependencies in Critical Infrastructures through UML,,,1
+Q08 critical infrastructure interdependence,relevance_score,2012,Application of UML for Risk Based Interdependencies Modelling in Critical Infrastructures,,,1
+Q08 critical infrastructure interdependence,relevance_score,2020,Comments on “Hybrid decision-making method for assessing interdependency and priority of critical infrastructure”,International Journal of Disaster Risk Reduction,10.1016/j.ijdrr.2020.101470,0
+Q08 critical infrastructure interdependence,relevance_score,2020,Interdependencies and the Energy Infrastructure.,OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information),,0
+Q08 critical infrastructure interdependence,relevance_score,2025,Interdependencies and third parties,International Journal of Critical Infrastructure Protection,10.1016/s1874-5482(25)00011-3,0
+Q08 critical infrastructure interdependence,relevance_score,2013,A Framework to Model the Interdependencies among Critical Infrastructures using the Nominal Group Technique (NGT),,,0
+Q08 critical infrastructure interdependence,relevance_score,2018,Modelling methodologies for analysing critical infrastructures,Journal of Simulation,10.1080/17477778.2017.1418640,31
+Q09 multilayer network resilience,cited_by_count,1998,Gradient-based learning applied to document recognition,Proceedings of the IEEE,10.1109/5.726791,73877
+Q09 multilayer network resilience,cited_by_count,2017,Recent advances in convolutional neural networks,Pattern Recognition,10.1016/j.patcog.2017.10.013,7669
+Q09 multilayer network resilience,cited_by_count,2017,Geometric Deep Learning: Going beyond Euclidean data,IEEE Signal Processing Magazine,10.1109/msp.2017.2693418,4886
+Q09 multilayer network resilience,cited_by_count,2014,Multilayer networks,Journal of Complex Networks,10.1093/comnet/cnu016,4274
+Q09 multilayer network resilience,cited_by_count,2016,Efficient multi-scale 3D CNN with fully connected CRF for accurate brain lesion segmentation,Medical Image Analysis,10.1016/j.media.2016.10.004,3995
+Q09 multilayer network resilience,cited_by_count,2021,"A review of uncertainty quantification in deep learning: Techniques, applications and challenges",Information Fusion,10.1016/j.inffus.2021.05.008,3979
+Q09 multilayer network resilience,cited_by_count,2019,Survey on deep learning with class imbalance,Journal Of Big Data,10.1186/s40537-019-0192-5,3910
+Q09 multilayer network resilience,cited_by_count,2017,Remote Sensing Image Scene Classification: Benchmark and State of the Art,Proceedings of the IEEE,10.1109/jproc.2017.2675998,3818
+Q09 multilayer network resilience,cited_by_count,2019,Machine learning and the physical sciences,Reviews of Modern Physics,10.1103/revmodphys.91.045002,3175
+Q09 multilayer network resilience,cited_by_count,2022,Ensemble deep learning: A review,Engineering Applications of Artificial Intelligence,10.1016/j.engappai.2022.105151,2781
+Q09 multilayer network resilience,cited_by_count,2016,Community detection in networks: A user guide,Physics Reports,10.1016/j.physrep.2016.09.002,2538
+Q09 multilayer network resilience,cited_by_count,2014,QSAR Modeling: Where Have You Been? Where Are You Going To?,Journal of Medicinal Chemistry,10.1021/jm4004285,2513
+Q09 multilayer network resilience,cited_by_count,2020,Networks beyond pairwise interactions: Structure and dynamics,Physics Reports,10.1016/j.physrep.2020.05.004,2290
+Q09 multilayer network resilience,cited_by_count,2011,Dynamic reconfiguration of human brain networks during learning,Proceedings of the National Academy of Sciences,10.1073/pnas.1018985108,1869
+Q09 multilayer network resilience,cited_by_count,2015,On Global Electricity Usage of Communication Technology: Trends to 2030,Challenges,10.3390/challe6010117,1771
+Q09 multilayer network resilience,relevance_score,2020,Hiding in Multilayer Networks,AAAI Publications (The Association for the Advancement of Artificial Intelligence (AAAI)),10.1609/aaai.v34i01.5451,10
+Q09 multilayer network resilience,relevance_score,2014,Multilayer networks,Journal of Complex Networks,10.1093/comnet/cnu016,4274
+Q09 multilayer network resilience,relevance_score,1991,Robustness in multilayer networks with one hidden layer,Revue technique Thomson-CSF,,0
+Q09 multilayer network resilience,relevance_score,2013,Mathematical Formulation of Multilayer Networks,Physical Review X,10.1103/physrevx.3.041022,1279
+Q09 multilayer network resilience,relevance_score,2025,How interdependent coupling affects the resilience of urban critical infrastructure(UCI),International Journal of Critical Infrastructure Protection,10.1016/j.ijcip.2025.100790,5
+Q09 multilayer network resilience,relevance_score,2015,Structural reducibility of multilayer networks,Nature Communications,10.1038/ncomms7864,747
+Q09 multilayer network resilience,relevance_score,2015,Evolutionary games on multilayer networks: a colloquium,The European Physical Journal B,10.1140/epjb/e2015-60270-7,830
+Q09 multilayer network resilience,relevance_score,2016,The physics of spreading processes in multilayer networks,Nature Physics,10.1038/nphys3865,700
+Q09 multilayer network resilience,relevance_score,2015,Explosive Synchronization in Adaptive and Multilayer Networks,Physical Review Letters,10.1103/physrevlett.114.038701,451
+Q09 multilayer network resilience,relevance_score,2015,Spreading Processes in Multilayer Networks,IEEE Transactions on Network Science and Engineering,10.1109/tnse.2015.2425961,317
+Q09 multilayer network resilience,relevance_score,2016,Control of Multilayer Networks,Scientific Reports,10.1038/srep20706,99
+Q09 multilayer network resilience,relevance_score,2017,Compressive-Sensing-Based Structure Identification for Multilayer Networks,IEEE Transactions on Cybernetics,10.1109/tcyb.2017.2655511,164
+Q09 multilayer network resilience,relevance_score,2023,Service flow changes in multilayer networks: A framework for measuring urban disaster resilience based on availability to critical facilities,Landscape and Urban Planning,10.1016/j.landurbplan.2023.104996,80
+Q09 multilayer network resilience,relevance_score,2020,A survey of community detection methods in multilayer networks,Data Mining and Knowledge Discovery,10.1007/s10618-020-00716-6,219
+Q09 multilayer network resilience,relevance_score,2018,Dynamic interdependence and competition in multilayer networks,Nature Physics,10.1038/s41567-018-0343-1,177
+Q10 flood early warning sensor network,cited_by_count,2019,Deep Learning Approach for Intelligent Intrusion Detection System,IEEE Access,10.1109/access.2019.2895334,2688
+Q10 flood early warning sensor network,cited_by_count,2011,"Vehicular Networking: A Survey and Tutorial on Requirements, Architectures, Challenges, Standards and Solutions",IEEE Communications Surveys & Tutorials,10.1109/surv.2011.061411.00019,1738
+Q10 flood early warning sensor network,cited_by_count,2020,Machine Learning Applications for Precision Agriculture: A Comprehensive Review,IEEE Access,10.1109/access.2020.3048415,1467
+Q10 flood early warning sensor network,cited_by_count,2022,Understanding the potential applications of Artificial Intelligence in Agriculture Sector,Advanced Agrochem,10.1016/j.aac.2022.10.001,1194
+Q10 flood early warning sensor network,cited_by_count,2022,Towards the Unmanned Aerial Vehicles (UAVs): A Comprehensive Review,Drones,10.3390/drones6060147,1173
+Q10 flood early warning sensor network,cited_by_count,2009,A Review of Wireless Sensor Technologies and Applications in Agriculture and Food Industry: State of the Art and Current Trends,Sensors,10.3390/s90604728,918
+Q10 flood early warning sensor network,cited_by_count,2019,Comprehensive Review of Artificial Neural Network Applications to Pattern Recognition,IEEE Access,10.1109/access.2019.2945545,916
+Q10 flood early warning sensor network,cited_by_count,2022,Enhancing smart farming through the applications of Agriculture 4.0 technologies,International Journal of Intelligent Networks,10.1016/j.ijin.2022.09.004,897
+Q10 flood early warning sensor network,cited_by_count,2018,Advances in greenhouse automation and controlled environment agriculture: A transition to plant factories and urban agriculture,International journal of agricultural and biological engineering,10.25165/j.ijabe.20181101.3210,856
+Q10 flood early warning sensor network,cited_by_count,2023,"A review of ensemble learning and data augmentation models for class imbalanced problems: Combination, implementation and evaluation",Expert Systems with Applications,10.1016/j.eswa.2023.122778,809
+Q10 flood early warning sensor network,cited_by_count,2022,"AI-big data analytics for building automation and management systems: a survey, actual challenges and future perspectives",Artificial Intelligence Review,10.1007/s10462-022-10286-2,761
+Q10 flood early warning sensor network,cited_by_count,2019,A Survey on Internet of Things and Cloud Computing for Healthcare,Electronics,10.3390/electronics8070768,760
+Q10 flood early warning sensor network,cited_by_count,2011,A Network of Terrestrial Environmental Observatories in Germany,Vadose Zone Journal,10.2136/vzj2010.0139,632
+Q10 flood early warning sensor network,cited_by_count,2022,"IoT-Enabled Smart Agriculture: Architecture, Applications, and Challenges",Applied Sciences,10.3390/app12073396,628
+Q10 flood early warning sensor network,cited_by_count,2024,"A Review of Precision Irrigation Water-Saving Technology under Changing Climate for Enhancing Water Use Efficiency, Crop Yield, and Environmental Footprints",Agriculture,10.3390/agriculture14071141,610
+Q10 flood early warning sensor network,relevance_score,2026,Urban Flood Early Warning System Based on Sensor Networks and Big Data,Journal of Multidisciplinary Research and Technology,10.63891/j-mart.v2i1.119,0
+Q10 flood early warning sensor network,relevance_score,2022,Early warning of impending flash flood based on AIoT,EURASIP Journal on Wireless Communications and Networking,10.1186/s13638-022-02096-5,48
+Q10 flood early warning sensor network,relevance_score,2016,An Adaptive e-Health Solution System for Disaster Management,International Journal of Science and Research (IJSR),10.21275/v5i1.nov153164,0
+Q10 flood early warning sensor network,relevance_score,2016,Using internet of things in monitoring and management of dams in Serbia,Facta universitatis - series Electronics and Energetics,10.2298/fuee1603419m,18
+Q10 flood early warning sensor network,relevance_score,2020,IoT based early warning system for torrential floods,FME Transaction,10.5937/fme2003511s,9
+Q10 flood early warning sensor network,relevance_score,2017,Predicting floods with Flickr tags,PLoS ONE,10.1371/journal.pone.0172870,56
+Q10 flood early warning sensor network,relevance_score,2023,Remote Early Warning System for Mountain Floods with Robust ZigBee Wireless Networks,Mobile Networks and Applications,10.1007/s11036-023-02163-1,5
+Q10 flood early warning sensor network,relevance_score,2026,A Hybrid Remote Sensing and Statistical Modelling Framework for River Water-Quality Forecasting During Extreme Hydrologic Events,International Journal of Innovative Science and Research Technology (IJISRT),10.38124/ijisrt/26mar073,0
+Q10 flood early warning sensor network,relevance_score,2026,AI Driven Sensor Networks for Early Flood Detection and Risk Mitigation,International Journal of Engineering Technology and Computer Research,,0
+Q10 flood early warning sensor network,relevance_score,2025,Review and Intercomparison of Machine Learning Applications for Short-term Flood Forecasting,Water Resources Management,10.1007/s11269-025-04093-x,113
+Q10 flood early warning sensor network,relevance_score,2025,IoT-Based Seismic Sensor Network Design for Early Warning System in Kalimantan : Literature Review,Journal of Computation Physics and Earth Science (JoCPES),10.63581/jocpes.v4i2.02,2
+Q10 flood early warning sensor network,relevance_score,2025,Role of IoT in Disaster Monitoring and Response: A Comprehensive Review,VFAST Transactions on Software Engineering,10.21015/vtse.v13i3.2193,2
+Q10 flood early warning sensor network,relevance_score,2019,Low-Cost Environmental Sensor Networks: Recent Advances and Future Directions,Frontiers in Earth Science,10.3389/feart.2019.00221,134
+Q10 flood early warning sensor network,relevance_score,2011,A middleware platform to support river monitoring using wireless sensor networks,Journal of the Brazilian Computer Society,10.1007/s13173-011-0029-3,63
+Q10 flood early warning sensor network,relevance_score,2026,A Comprehensive Survey on IoT and Machine Learning for Flood Early Warning Systems,Electronics,10.3390/electronics15225243,0
+Q11 sensor placement flood,cited_by_count,1993,Improved Localizadon of Cortical Activity by Combining EEG and MEG with MRI Cortical Surface Reconstruction: A Linear Approach,Journal of Cognitive Neuroscience,10.1162/jocn.1993.5.2.162,2244
+Q11 sensor placement flood,cited_by_count,2020,Machine Learning Applications for Precision Agriculture: A Comprehensive Review,IEEE Access,10.1109/access.2020.3048415,1467
+Q11 sensor placement flood,cited_by_count,2011,The International Soil Moisture Network: a data hosting facility for global in situ soil moisture measurements,Hydrology and earth system sciences,10.5194/hess-15-1675-2011,1334
+Q11 sensor placement flood,cited_by_count,2022,Smart Farming: Internet of Things (IoT)-Based Sustainable Agriculture,Agriculture,10.3390/agriculture12101745,1147
+Q11 sensor placement flood,cited_by_count,2014,"Machine Learning in Wireless Sensor Networks: Algorithms, Strategies, and Applications",IEEE Communications Surveys & Tutorials,10.1109/comst.2014.2320099,1122
+Q11 sensor placement flood,cited_by_count,2014,Energy efficiency in wireless sensor networks: A top-down survey,Computer Networks,10.1016/j.comnet.2014.03.027,1071
+Q11 sensor placement flood,cited_by_count,2017,A Survey of Wearable Devices and Challenges,IEEE Communications Surveys & Tutorials,10.1109/comst.2017.2731979,1001
+Q11 sensor placement flood,cited_by_count,2005,Uncertainty assessment of hydrologic model states and parameters: Sequential data assimilation using the particle filter,Water Resources Research,10.1029/2004wr003604,804
+Q11 sensor placement flood,cited_by_count,2019,"A Survey on LoRa Networking: Research Problems, Current Solutions, and Open Issues",IEEE Communications Surveys & Tutorials,10.1109/comst.2019.2949598,614
+Q11 sensor placement flood,cited_by_count,2016,"A Survey of Multi-Objective Optimization in Wireless Sensor Networks: Metrics, Algorithms, and Open Problems",IEEE Communications Surveys & Tutorials,10.1109/comst.2016.2610578,541
+Q11 sensor placement flood,cited_by_count,2014,A Communications-Oriented Perspective on Traffic Management Systems for Smart Cities: Challenges and Innovative Approaches,IEEE Communications Surveys & Tutorials,10.1109/comst.2014.2339817,532
+Q11 sensor placement flood,cited_by_count,2021,A Comprehensive Review of Coverage Path Planning in Robotics Using Classical and Heuristic Algorithms,IEEE Access,10.1109/access.2021.3108177,454
+Q11 sensor placement flood,cited_by_count,2014,On the Security of the Automatic Dependent Surveillance-Broadcast Protocol,IEEE Communications Surveys & Tutorials,10.1109/comst.2014.2365951,369
+Q11 sensor placement flood,cited_by_count,2017,"Privacy in the Smart City—Applications, Technologies, Challenges, and Solutions",IEEE Communications Surveys & Tutorials,10.1109/comst.2017.2748998,354
+Q11 sensor placement flood,cited_by_count,2023,Federated Learning for Connected and Automated Vehicles: A Survey of Existing Approaches and Challenges,IEEE Transactions on Intelligent Vehicles,10.1109/tiv.2023.3332675,349
+Q11 sensor placement flood,relevance_score,2022,A Network Observability Framework for Sensor Placement in Flood Control Networks to Improve Flood Situational Awareness and Risk Management,Reliability Engineering & System Safety,10.1016/j.ress.2022.108366,56
+Q11 sensor placement flood,relevance_score,2018,Data Assimilation in Hydrologic Routing: Impact of Model Error and Sensor Placement on Flood Forecasting,Journal of Hydrologic Engineering,10.1061/(asce)he.1943-5584.0001656,15
+Q11 sensor placement flood,relevance_score,2022,Sensor placement with optimal damage detectability for statistical damage detection,Mechanical Systems and Signal Processing,10.1016/j.ymssp.2021.108767,52
+Q11 sensor placement flood,relevance_score,2015,Sensor placement with time-to-detection guarantees,EURO Journal on Transportation and Logistics,10.1007/s13676-015-0086-4,13
+Q11 sensor placement flood,relevance_score,2024,Information-theoretic sensor placement for large sewer networks,Water Research,10.1016/j.watres.2024.122718,14
+Q11 sensor placement flood,relevance_score,2021,Observability‐Based Sensor Placement Improves Contaminant Tracing in River Networks,Water Resources Research,10.1029/2020wr029551,25
+Q11 sensor placement flood,relevance_score,2026,Multi-objective optimization of sensor placement in urban drainage systems using flood observations derived from social media,Journal of Environmental Management,10.1016/j.jenvman.2026.131101,0
+Q11 sensor placement flood,relevance_score,2019,Optimal sensor placement for sewer capacity risk management,Digital Collections of Colorado (Colorado State University),10.25675/3.018718,2
+Q11 sensor placement flood,relevance_score,2026,A topology-first and demand-driven sensor placement framework for hydraulic-state reconstruction in urban drainage networks,Water Research,10.1016/j.watres.2026.126713,1
+Q11 sensor placement flood,relevance_score,2022,Exact and approximation algorithms for sensor placement against DDoS attacks,International Journal of Applied Mathematics and Computer Science,10.34768/amcs-2022-0004,5
+Q11 sensor placement flood,relevance_score,2024,Graph Neural Networks for Sensor Placement: A Proof of Concept towards a Digital Twin of Water Distribution Systems,Water,10.3390/w16131835,29
+Q11 sensor placement flood,relevance_score,2009,Optimal Sensor Placement for Detection against Distributed Denial of Service Attacks,Pakistan journal of engineering and applied sciences,10.67635/pjeas.2009.4.1.801,4
+Q11 sensor placement flood,relevance_score,2025,Optimal Coupled Sensor Placement and Path Planning in Unknown Time-Varying Environments,Journal of Guidance Control and Dynamics,10.2514/1.g009081,1
+Q11 sensor placement flood,relevance_score,2026,Probabilistic urban flood prediction with multivariate assimilation of sewer and surface observations,Water Research,10.1016/j.watres.2026.126065,2
+Q11 sensor placement flood,relevance_score,2025,Sensor Placement for the Classification of Multiple Failure Types in Urban Water Distribution Networks,Urban Science,10.3390/urbansci9100413,2
+Q12 LoRa link reliability,cited_by_count,2012,"Structure, function and diversity of the healthy human microbiome",Nature,10.1038/nature11234,13240
+Q12 LoRa link reliability,cited_by_count,2012,Comprehensive molecular characterization of human colon and rectal cancer,Nature,10.1038/nature11252,9480
+Q12 LoRa link reliability,cited_by_count,2010,Global Biodiversity: Indicators of Recent Declines,Science,10.1126/science.1187512,6055
+Q12 LoRa link reliability,cited_by_count,2022,Integrated Sensing and Communications: Toward Dual-Functional Wireless Networks for 6G and Beyond,IEEE Journal on Selected Areas in Communications,10.1109/jsac.2022.3156632,5087
+Q12 LoRa link reliability,cited_by_count,2017,Sedentary Behavior Research Network (SBRN) – Terminology Consensus Project process and outcome,International Journal of Behavioral Nutrition and Physical Activity,10.1186/s12966-017-0525-8,4881
+Q12 LoRa link reliability,cited_by_count,2020,Pan-cancer analysis of whole genomes,Nature,10.1038/s41586-020-1969-6,3473
+Q12 LoRa link reliability,cited_by_count,2011,Clinical Practice Guidelines by the Infectious Diseases Society of America for the Treatment of Methicillin-Resistant Staphylococcus aureus Infections in Adults,Clinical Infectious Diseases,10.1093/cid/ciq146,3375
+Q12 LoRa link reliability,cited_by_count,2019,A Survey of Indoor Localization Systems and Technologies,IEEE Communications Surveys & Tutorials,10.1109/comst.2019.2911558,3012
+Q12 LoRa link reliability,cited_by_count,2012,A framework for human microbiome research,Nature,10.1038/nature11209,2937
+Q12 LoRa link reliability,cited_by_count,2017,Low Power Wide Area Networks: An Overview,IEEE Communications Surveys & Tutorials,10.1109/comst.2017.2652320,2546
+Q12 LoRa link reliability,cited_by_count,2016,A Study of LoRa: Long Range & Low Power Networks for the Internet of Things,Sensors,10.3390/s16091466,2081
+Q12 LoRa link reliability,cited_by_count,2023,Global Carbon Budget 2023,Earth system science data,10.5194/essd-15-5301-2023,2079
+Q12 LoRa link reliability,cited_by_count,2018,A comparative study of LPWAN technologies for large-scale IoT deployment,ICT Express,10.1016/j.icte.2017.12.005,2075
+Q12 LoRa link reliability,cited_by_count,2021,"6G Wireless Systems: Vision, Requirements, Challenges, Insights, and Opportunities",Proceedings of the IEEE,10.1109/jproc.2021.3061701,2013
+Q12 LoRa link reliability,cited_by_count,2020,Satellite Communications in the New Space Era: A Survey and Future Challenges,IEEE Communications Surveys & Tutorials,10.1109/comst.2020.3028247,1973
+Q12 LoRa link reliability,relevance_score,2017,"Performance of a low-power wide-area network based on LoRa technology: Doppler robustness, scalability, and coverage",International Journal of Distributed Sensor Networks,10.1177/1550147717699412,432
+Q12 LoRa link reliability,relevance_score,2017,An Experimental Evaluation of the Reliability of LoRa Long-Range Low-Power Wireless Communication,Journal of Sensor and Actuator Networks,10.3390/jsan6020007,297
+Q12 LoRa link reliability,relevance_score,2019,"Measurement, Characterization, and Modeling of LoRa Technology in Multifloor Buildings",IEEE Internet of Things Journal,10.1109/jiot.2019.2946900,153
+Q12 LoRa link reliability,relevance_score,2019,Characterization of LoRa Point-to-Point Path Loss: Measurement Campaigns and Modeling Considering Censored Data,IEEE Internet of Things Journal,10.1109/jiot.2019.2953804,121
+Q12 LoRa link reliability,relevance_score,2020,A Real-Time LoRa Protocol for Industrial Monitoring and Control Systems,IEEE Access,10.1109/access.2020.2977659,52
+Q12 LoRa link reliability,relevance_score,2018,Impact of LoRa Imperfect Orthogonality: Analysis of Link-Level Performance,IEEE Communications Letters,10.1109/lcomm.2018.2797057,443
+Q12 LoRa link reliability,relevance_score,2026,A Progressive Evaluation of MIMO Techniques in LoRa-Type Wireless Sensor Networks Under Imperfect Channel State Information,Electronics,10.3390/electronics15040867,1
+Q12 LoRa link reliability,relevance_score,2020,Analysis of the Reliability of LoRa,IEEE Communications Letters,10.1109/lcomm.2020.3034865,41
+Q12 LoRa link reliability,relevance_score,2018,Scalability Analysis of a LoRa Network Under Imperfect Orthogonality,IEEE Transactions on Industrial Informatics,10.1109/tii.2018.2864681,299
+Q12 LoRa link reliability,relevance_score,2020,"A study of the LoRa signal propagation in forest, urban, and suburban environments",Annals of Telecommunications,10.1007/s12243-020-00789-w,135
+Q12 LoRa link reliability,relevance_score,2016,A Study of LoRa: Long Range & Low Power Networks for the Internet of Things,Sensors,10.3390/s16091466,2081
+Q12 LoRa link reliability,relevance_score,2020,Reliability Improvement of LoRa with ARQ and Relay Node,Symmetry,10.3390/sym12040552,30
+Q12 LoRa link reliability,relevance_score,2017,Low Power Wide Area Network Analysis: Can LoRa Scale?,IEEE Wireless Communications Letters,10.1109/lwc.2016.2647247,846
+Q12 LoRa link reliability,relevance_score,2026,"A Comparative Review of Wireless Communication Technologies for IoT and Long-Range Links: Power, Data Rate, Reliability, Propagation, Cost, and Spectral Efficie",IEEE Access,10.1109/access.2026.3754738,0
+Q12 LoRa link reliability,relevance_score,2018,Tracking and Monitoring System Based on LoRa Technology for Lightweight Boats,Electronics,10.3390/electronics8010015,114
+Q13 Nepal flood early warning,cited_by_count,2018,Global fatal landslide occurrence from 2004 to 2016,Natural hazards and earth system sciences,10.5194/nhess-18-2161-2018,2676
+Q13 Nepal flood early warning,cited_by_count,2020,The 2020 report of The Lancet Countdown on health and climate change: responding to converging crises,The Lancet,10.1016/s0140-6736(20)32290-x,2363
+Q13 Nepal flood early warning,cited_by_count,2008,"Spatial data for landslide susceptibility, hazard, and vulnerability assessment: An overview",Engineering Geology,10.1016/j.enggeo.2008.03.010,1684
+Q13 Nepal flood early warning,cited_by_count,2020,Google Earth Engine Cloud Computing Platform for Remote Sensing Big Data Applications: A Comprehensive Review,IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing,10.1109/jstars.2020.3021052,1411
+Q13 Nepal flood early warning,cited_by_count,2012,A survey of urban climate change experiments in 100 cities,Global Environmental Change,10.1016/j.gloenvcha.2012.07.005,1302
+Q13 Nepal flood early warning,cited_by_count,2001,The increase in risk factors for leishmaniasis worldwide,Transactions of the Royal Society of Tropical Medicine and Hygiene,10.1016/s0035-9203(01)90223-8,1277
+Q13 Nepal flood early warning,cited_by_count,1985,Analysis of the phenology of global vegetation using meteorological satellite data,International Journal of Remote Sensing,10.1080/01431168508948281,1246
+Q13 Nepal flood early warning,cited_by_count,2019,"Earthquake‐Induced Chains of Geologic Hazards: Patterns, Mechanisms, and Impacts",Reviews of Geophysics,10.1029/2018rg000626,1116
+Q13 Nepal flood early warning,cited_by_count,2021,"A massive rock and ice avalanche caused the 2021 disaster at Chamoli, Indian Himalaya",Science,10.1126/science.abh4455,1022
+Q13 Nepal flood early warning,cited_by_count,2004,Are We Consuming Too Much?,The Journal of Economic Perspectives,10.1257/0895330042162377,1012
+Q13 Nepal flood early warning,cited_by_count,2013,Selecting among five common modelling approaches for integrated environmental assessment and management,Environmental Modelling & Software,10.1016/j.envsoft.2013.05.005,996
+Q13 Nepal flood early warning,cited_by_count,2021,Supply chain disruptions and resilience: a major review and future research agenda,Annals of Operations Research,10.1007/s10479-020-03912-1,991
+Q13 Nepal flood early warning,cited_by_count,2018,Broad threat to humanity from cumulative climate hazards intensified by greenhouse gas emissions,Nature Climate Change,10.1038/s41558-018-0315-6,877
+Q13 Nepal flood early warning,cited_by_count,2021,A systematic global stocktake of evidence on human adaptation to climate change,Nature Climate Change,10.1038/s41558-021-01170-y,857
+Q13 Nepal flood early warning,cited_by_count,2007,"Natural Disasters, Economic Development, and Humanitarian Aid",The Journal of Economic Perspectives,10.1257/jep.21.3.199,828
+Q13 Nepal flood early warning,relevance_score,2014,Societal impacts and vulnerability to floods in Bangladesh and Nepal,Weather and Climate Extremes,10.1016/j.wace.2014.11.001,355
+Q13 Nepal flood early warning,relevance_score,2017,Disaster Early Warning Systems in Nepal: Institutional and Operational Frameworks,Journal of Geography & Natural Disasters,10.4172/2167-0587.1000196,47
+Q13 Nepal flood early warning,relevance_score,2026,"Flood Disasters in Nepal (2000-2026): A rapid review of epidemiological trends, health impacts and health system preparedness and response",Nepal Journal of Epidemiology,10.3126/nje.v16i3.100638,0
+Q13 Nepal flood early warning,relevance_score,2015,Disaster risk profile and existing legal framework of Nepal: floods and landslides,Risk Management and Healthcare Policy,10.2147/rmhp.s90238,69
+Q13 Nepal flood early warning,relevance_score,2019,Determinants of Flood Disaster Households’ Vulnerability in Nepal,Economic Journal of Development Issues,10.3126/ejdi.v25i1-2.25093,11
+Q13 Nepal flood early warning,relevance_score,2017,Community-based early warning systems for flood risk mitigation in Nepal,Natural hazards and earth system sciences,10.5194/nhess-17-423-2017,126
+Q13 Nepal flood early warning,relevance_score,2013,Community Based Approach to Flood Early Warning in West Rapti River Basin of Nepal,IDRiM Journal,10.5595/001c.11707,80
+Q13 Nepal flood early warning,relevance_score,2020,Communicating complex forecasts: an analysis of the approach in Nepal's flood early warning system,Geoscience Communication,10.5194/gc-3-49-2020,61
+Q13 Nepal flood early warning,relevance_score,2026,"Nepal Floods and Their Relationship with Glacial Lake Outburst Floods (GLOFS): Spatial Patterns, Environmental Impacts and Risk-Reduction Strategies",International Journal of Research and Innovation in Applied Science,10.51584/ijrias.2026.11100005,0
+Q13 Nepal flood early warning,relevance_score,2017,Water Induced Disasters of Nepal: Floods and Landslides,Dialnet (Universidad de la Rioja),,1
+Q13 Nepal flood early warning,relevance_score,2023,Descriptive Study of Community Based Disaster Management in Rural Western Nepal,The Journal of Economic Concerns,10.3126/tjec.v14i1-2.62311,2
+Q13 Nepal flood early warning,relevance_score,2008,Disasters and environmental degradation in Nepal: focus on urban areas,Journal of Nepal Geological Society,10.3126/jngs.v38i0.31482,1
+Q13 Nepal flood early warning,relevance_score,2026,Multisource observations of the catastrophic 2026 ice-rock avalanche and cascading hazard in the Nepal Himalaya,Journal of Mountain Science,10.1007/s11629-026-1475-x,3
+Q13 Nepal flood early warning,relevance_score,2025,Effects of Climate Change on Malaria Risk to Human Health: A Review,Atmosphere,10.3390/atmos16010071,72
+Q13 Nepal flood early warning,relevance_score,2017,Improving flood early warning lead time in Nepal,,,1

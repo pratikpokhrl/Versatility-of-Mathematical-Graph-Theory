@@ -1,0 +1,99 @@
+key,doi,year,title,venue
+fiedler1973,10.21136/CMJ.1973.101168,1973,Algebraic connectivity of graphs,Czechoslovak Mathematical Journal
+merris1994,10.1016/0024-3795(94)90486-3,1994,Laplacian matrices of graphs: a survey,Linear Algebra and its Applications
+kleinrandic1993,10.1007/BF01164627,1993,Resistance distance,Journal of Mathematical Chemistry
+gutmanmohar1996,10.1021/ci960007t,1996,The Quasi-Wiener and the Kirchhoff Indices Coincide,Journal of Chemical Information and Computer Sciences
+ghosh2008,10.1137/050645452,2008,Minimizing Effective Resistance of a Graph,SIAM Review
+ellens2011,10.1016/j.laa.2011.02.024,2011,Effective graph resistance,Linear Algebra and its Applications
+jamakovic2008,10.1007/978-3-540-79549-0_16,2008,On the Robustness of Complex Networks by Using the Algebraic Connectivity,Lecture Notes in Computer Science
+olfati2004,10.1109/TAC.2004.834113,2004,Consensus Problems in Networks of Agents With Switching Topology and Time-Delays,IEEE Transactions on Automatic Control
+dorfler2018,10.1109/JPROC.2018.2821924,2018,"Electrical Networks and Algebraic Graph Theory: Models, Properties, and Applications",Proceedings of the IEEE
+newman2003,10.1137/S003614450342480,2003,The Structure and Function of Complex Networks,SIAM Review
+albert2000,10.1038/35019019,2000,Error and attack tolerance of complex networks,Nature
+callaway2000,10.1103/PhysRevLett.85.5468,2000,Network Robustness and Fragility: Percolation on Random Graphs,Physical Review Letters
+cohen2000,10.1103/PhysRevLett.85.4626,2000,Resilience of the Internet to Random Breakdowns,Physical Review Letters
+kivela2014,10.1093/comnet/cnu016,2014,Multilayer networks,Journal of Complex Networks
+boccaletti2014,10.1016/j.physrep.2014.07.001,2014,The structure and dynamics of multilayer networks,Physics Reports
+buldyrev2010,10.1038/nature08932,2010,Catastrophic cascade of failures in interdependent networks,Nature
+rinaldi2001,10.1109/37.969131,2001,"Identifying, understanding, and analyzing critical infrastructure interdependencies",IEEE Control Systems
+holme2012,10.1016/j.physrep.2012.03.001,2012,Temporal networks,Physics Reports
+kempe2002,10.1006/jcss.2002.1829,2002,Connectivity and Inference Problems for Temporal Networks,Journal of Computer and System Sciences
+watts1998,10.1038/30918,1998,Collective dynamics of ‘small-world’ networks,Nature
+barabasi1999,10.1126/science.286.5439.509,1999,Emergence of Scaling in Random Networks,Science
+freeman1978,10.1016/0378-8733(78)90021-7,1978,Centrality in social networks conceptual clarification,Social Networks
+bonacich1987,10.1086/228631,1987,Power and Centrality: A Family of Measures,American Journal of Sociology
+krackhardt1990,10.2307/2393394,1990,"Assessing the Political Landscape: Structure, Cognition, and Power in Organizations",Administrative Science Quarterly
+borgatti2005,10.1016/j.socnet.2004.11.008,2005,Centrality and network flow,Social Networks
+borgatti2009,10.1126/science.1165821,2009,Network Analysis in the Social Sciences,Science
+brandes2001,10.1080/0022250X.2001.9990249,2001,A faster algorithm for betweenness centrality*,The Journal of Mathematical Sociology
+granovetter1973,10.1086/225469,1973,The Strength of Weak Ties,American Journal of Sociology
+zachary1977,10.1086/jar.33.4.3629752,1977,An Information Flow Model for Conflict and Fission in Small Groups,Journal of Anthropological Research
+girvan2002,10.1073/pnas.122653799,2002,Community structure in social and biological networks,Proceedings of the National Academy of Sciences
+newman2006,10.1073/pnas.0601602103,2006,Modularity and community structure in networks,Proceedings of the National Academy of Sciences
+blondel2008,10.1088/1742-5468/2008/10/P10008,2008,Fast unfolding of communities in large networks,Journal of Statistical Mechanics: Theory and Experiment
+domingos2001,10.1145/502512.502525,2001,Mining the network value of customers,Proceedings of the seventh ACM SIGKDD international conference on Knowledge discovery and data mining
+kempe2003,10.1145/956750.956769,2003,Maximizing the spread of influence through a social network,Proceedings of the ninth ACM SIGKDD international conference on Knowledge discovery and data mining
+watts2002,10.1073/pnas.082090499,2002,A simple model of global cascades on random networks,Proceedings of the National Academy of Sciences
+centola2010,10.1126/science.1185231,2010,The Spread of Behavior in an Online Social Network Experiment,Science
+vosoughi2018,10.1126/science.aap9559,2018,The spread of true and false news online,Science
+delvicario2016,10.1073/pnas.1517441113,2016,The spreading of misinformation online,Proceedings of the National Academy of Sciences
+cinelli2021,10.1073/pnas.2023301118,2021,The echo chamber effect on social media,Proceedings of the National Academy of Sciences
+keeling2005,10.1098/rsif.2005.0051,2005,Networks and epidemic models,Journal of The Royal Society Interface
+pastor2015,10.1103/RevModPhys.87.925,2015,Epidemic processes in complex networks,Reviews of Modern Physics
+fowler2006,10.1093/pan/mpl002,2006,Connecting the Congress: A Study of Cosponsorship Networks,Political Analysis
+dijkstra1959,10.1007/BF01386390,1959,A note on two problems in connexion with graphs,Numerische Mathematik
+fordfulkerson1956,10.4153/CJM-1956-045-5,1956,Maximal Flow Through a Network,Canadian Journal of Mathematics
+kruskal1956,10.1090/S0002-9939-1956-0078686-7,1956,On the shortest spanning subtree of a graph and the traveling salesman problem,Proceedings of the American Mathematical Society
+kelley1959,10.1145/1460299.1460318,1959,Critical-path planning and scheduling,"Papers presented at the December 1-3, 1959, eastern joint IRE-AIEE-ACM computer conference on - IRE-AIEE-ACM '59 (Eastern)"
+malcolm1959,10.1287/opre.7.5.646,1959,Application of a Technique for Research and Development Program Evaluation,Operations Research
+church1974,10.1007/BF01942293,1974,The maximal covering location problem,Papers of the Regional Science Association
+daskin1983,10.1287/trsc.17.1.48,1983,"A Maximum Expected Covering Location Model: Formulation, Properties and Heuristic Solution",Transportation Science
+snyder2005,10.1287/trsc.1040.0107,2005,Reliability Models for Facility Location: The Expected Failure Cost Case,Transportation Science
+feige1998,10.1145/285055.285059,1998,"A threshold of ln
+                    <i>n</i>
+                    for approximating set cover",Journal of the ACM
+khuller1999,10.1016/S0020-0190(99)00031-9,1999,The budgeted maximum coverage problem,Information Processing Letters
+haynes2002,10.1137/S0895480100375831,2002,Domination in Graphs Applied to Electric Power Networks,SIAM Journal on Discrete Mathematics
+kim2011,10.1016/j.jom.2010.11.001,2011,Structural investigation of supply networks: A social network analysis approach,Journal of Operations Management
+craighead2007,10.1111/j.1540-5915.2007.00151.x,2007,The Severity of Supply Chain Disruptions: Design Characteristics and Mitigation Capabilities,Decision Sciences
+hearnshaw2013,10.1108/01443571311307343,2013,A complex network approach to supply chain network theory,International Journal of Operations \& Production Management
+perera2017,10.1007/s41109-017-0053-0,2017,Network science approach to modelling the topology and robustness of supply chain networks: a review and perspective,Applied Network Science
+ivanov2020,10.1080/00207543.2020.1750727,2020,Viability of intertwined supply networks: extending the supply chain resilience angles towards survivability. A position paper motivated by COVID-19 outbreak,International Journal of Production Research
+akyildiz2002,10.1016/S1389-1286(01)00302-4,2002,Wireless sensor networks: a survey,Computer Networks
+younis2008,10.1016/j.adhoc.2007.05.003,2008,Strategies and techniques for node placement in wireless sensor networks: A survey,Ad Hoc Networks
+wan2004,10.1023/B:MONE.0000013625.87793.13,2004,Distributed Construction of Connected Dominating Set in Wireless Ad Hoc Networks,Mobile Networks and Applications
+basher2006,10.1098/rsta.2006.1819,2006,Global early warning systems for natural hazards: systematic and people-centred,"Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences"
+sattele2015,10.1016/j.ress.2015.05.003,2015,Reliability and effectiveness of early warning systems for natural hazards: Concept and application to debris flow warning,Reliability Engineering \& System Safety
+krause2008,10.1061/(ASCE)0733-9496(2008)134:6(516),2008,Efficient Sensor Placement Optimization for Securing Large Water Distribution Networks,Journal of Water Resources Planning and Management
+brin1998,10.1016/S0169-7552(98)00110-X,1998,The anatomy of a large-scale hypertextual Web search engine,Computer Networks and ISDN Systems
+latora2001,10.1103/PhysRevLett.87.198701,2001,Efficient Behavior of Small-World Networks,Physical Review Letters
+burt2004,10.1086/421787,2004,Structural Holes and Good Ideas,American Journal of Sociology
+coleman1988,10.1086/228943,1988,Social Capital in the Creation of Human Capital,American Journal of Sociology
+shalizi2011,10.1177/0049124111404820,2011,Homophily and Contagion Are Generically Confounded in Observational Social Network Studies,Sociological Methods \& Research
+bringmann2019,10.1037/abn0000446,2019,What do centrality measures measure in psychological networks?,Journal of Abnormal Psychology
+holme2015,10.1140/epjb/e2015-60657-4,2015,Modern temporal network theory: a colloquium,The European Physical Journal B
+williams2016,10.1098/rsos.160196,2016,"Spatio-temporal networks: reachability, centrality and robustness",Royal Society Open Science
+fortunato2016,10.1016/j.physrep.2016.09.002,2016,Community detection in networks: A user guide,Physics Reports
+dedomenico2013,10.1103/PhysRevX.3.041022,2013,Mathematical Formulation of Multilayer Networks,Physical Review X
+freitas2022,10.1109/TKDE.2022.3163672,2022,Graph Vulnerability and Robustness: A Survey,IEEE Transactions on Knowledge and Data Engineering
+meng2018,10.1016/j.watres.2018.06.048,2018,Topological attributes of network resilience: A study in water distribution systems,Water Research
+berezin2015,10.1038/srep08934,2015,Localized attacks on spatially embedded networks with dependencies,Scientific Reports
+martin2014,10.1016/j.physa.2014.02.043,2014,Algebraic connectivity of interdependent networks,Physica A: Statistical Mechanics and its Applications
+dixit2020,10.1016/j.ijpe.2020.107655,2020,Assessment of pre and post-disaster supply chain resilience based on network structural parameters with CVaR as a risk measure,International Journal of Production Economics
+katsaliaki2021,10.1007/s10479-020-03912-1,2022,Supply chain disruptions and resilience: a major review and future research agenda,Annals of Operations Research
+hines2010,10.1063/1.3489887,2010,Do topological models provide good information about electricity infrastructure vulnerability?,Chaos: An Interdisciplinary Journal of Nonlinear Science
+albert2004,10.1103/PhysRevE.69.025103,2004,Structural vulnerability of the North American power grid,Physical Review E
+pagani2013,10.1016/j.physa.2013.01.023,2013,The Power Grid as a complex network: A survey,Physica A: Statistical Mechanics and its Applications
+bompard2009,10.1016/j.ijcip.2009.02.002,2009,Analysis of structural vulnerabilities in power transmission grids,International Journal of Critical Infrastructure Protection
+cuadra2015,10.3390/en8099211,2015,A Critical Review of Robustness in Power Grids Using Complex Networks Concepts,Energies
+adhikari2023,10.1016/j.nhres.2023.07.001,2023,Evaluation of post extreme floods in high mountain region: A case study of the Melamchi flood 2021 ​at the Koshi River Basin in Nepal,Natural Hazards Research
+wasserman1994,10.1017/CBO9780511815478,1994,Social Network Analysis,
+newman2010,10.1093/acprof:oso/9780199206650.001.0001,2010,Networks,
+borgatti2006,10.1016/j.socnet.2005.11.005,2006,A Graph-theoretic perspective on centrality,Social Networks
+spearman1904,10.2307/1412159,1904,The Proof and Measurement of Association between Two Things,The American Journal of Psychology
+kitsak2010,10.1038/nphys1746,2010,Identification of influential spreaders in complex networks,Nature Physics
+lu2016,10.1016/j.physrep.2016.06.007,2016,Vital nodes identification in complex networks,Physics Reports
+valente2012,10.1126/science.1217330,2012,Network Interventions,Science
+provan2008,10.1093/jopart/mum015,2007,"Modes of Network Governance: Structure, Management, and Effectiveness",Journal of Public Administration Research and Theory
+hosseini2016,10.1016/j.ress.2015.08.006,2016,A review of definitions and measures of system resilience,Reliability Engineering \& System Safety
+ouyang2014,10.1016/j.ress.2013.06.040,2014,Review on modeling and simulation of interdependent critical infrastructure systems,Reliability Engineering \& System Safety

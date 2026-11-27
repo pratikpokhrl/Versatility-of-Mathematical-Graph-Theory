@@ -1,0 +1,22 @@
+design,algebraic_connectivity,expected_coverage_60_floods,single_point_of_failure
+M1_uniform_BK,0.0,0.66,R00 G_HELAMBU G_HELAMBU-R00
+M1_uniform_IC,0.0,0.073,R00 G_HELAMBU G_HELAMBU-R00
+M2_expert,0.0,0.563,G_HELAMBU
+M4_geometric,0.0,0.08,M15IC R00 G_HELAMBU G_HELAMBU-R00 M15IC-R00
+M6_mclp_timed,0.0,0.211,R15
+M8a_river_betweenness,0.0,0.402,M35BK G_HELAMBU G_HELAMBU-M35BK
+M8b_comm_closeness,0.0,0.542,G_HELAMBU
+M8c_lambda2,0.0,0.464,M09BK R00 G_HELAMBU G_HELAMBU-R00 M09BK-R00
+M4_geometric_BKonly,0.0,0.557,M25BK R05 G_HELAMBU G_HELAMBU-R05 M25BK-R05
+M6_mclp_timed_BKonly,0.0,0.427,M07BK R00 G_HELAMBU G_HELAMBU-R00 M07BK-R00
+M8a_river_betweenness_BKonly,0.0,0.402,M35BK G_HELAMBU G_HELAMBU-M35BK
+M8b_comm_closeness_BKonly,0.0,0.542,G_HELAMBU
+M8c_lambda2_BKonly,0.0,0.634,R00 G_HELAMBU G_HELAMBU-R00
+M8d_comm_degree,0.0,0.542,G_HELAMBU
+M8d_comm_degree_BKonly,0.0,0.542,G_HELAMBU
+M7_greedy_joint,0.0,0.6,M29BK G_HELAMBU G_HELAMBU-M29BK
+OPT_nominal,0.0,0.693,R00 G_HELAMBU G_HELAMBU-R00
+OPT_expected (this work),0.466,0.804,none
+OPT_robust_k1 (this work),0.764,0.784,none
+q01_B8 (Phase 7 ref),1.0,0.81,none
+recommended_B8,0.466,0.854,none

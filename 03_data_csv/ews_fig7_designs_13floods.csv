@@ -1,0 +1,10 @@
+design,label_in_paper,coverage_no_failures,expected_coverage
+M1_uniform_BK,Uniform spacing (bank units),0.947,0.695
+M8a_river_betweenness,River betweenness,0.505,0.384
+M8b_comm_closeness,Radio closeness / degree,0.586,0.51
+M8c_lambda2,Algebraic connectivity rule,0.864,0.588
+M8c_lambda2_BKonly,Algebraic connectivity rule (bank units),0.912,0.678
+OPT_nominal,Coverage-only optimum,0.996,0.725
+OPT_expected (this work),"Expected-coverage optimum, variant 1",0.985,0.908
+OPT_robust_k1 (this work),Worst-single-failure optimum,0.947,0.857
+q01_B8 (Phase 7 ref),"Expected-coverage optimum, variant 2",0.985,0.912
